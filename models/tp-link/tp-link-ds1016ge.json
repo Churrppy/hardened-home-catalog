@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-ds1016ge",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada DS1016GE",
+  "notes": "Unmanaged. Page title: \"Omada 16-Port Gigabit Easy Smart Switch\".",
+  "ports": 16,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1016ge/",
+  "verified_on": "2026-12-19"
+}

@@ -24,6 +24,203 @@
       "verified_on": "2026-12-19"
     },
     {
+      "key": "tp-link-ds1008x",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS1008X",
+      "notes": "Unmanaged. Page title: \"Omada 8-Port 10G Unmanaged Desktop/Rackmount Switch\".",
+      "ports": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1008x/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds1016g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS1016G",
+      "notes": "Unmanaged. Page title: \"Omada 16-Port Gigabit Unmanaged Rackmount Switch\".",
+      "ports": 16,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1016g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds1016ge",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS1016GE",
+      "notes": "Unmanaged. Page title: \"Omada 16-Port Gigabit Easy Smart Switch\".",
+      "ports": 16,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1016ge/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds1018gmp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS1018GMP",
+      "notes": "Unmanaged. Page title: \"Omada 18-Port Gigabit Unmanaged Rackmount Switch with 16-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 18,
+      "poe_budget_w": 250,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1018gmp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds1024g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS1024G",
+      "notes": "Unmanaged. Page title: \"Omada 24-Port Gigabit Unmanaged Rackmount Switch\".",
+      "ports": 24,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1024g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds1024ge",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS1024GE",
+      "notes": "Unmanaged. Page title: \"Omada 24-Port Gigabit Easy Smart Switch\".",
+      "ports": 24,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1024ge/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds105g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS105G",
+      "notes": "Unmanaged. Page title: \"Omada 5-Port Gigabit Unmanaged Desktop Switch\".",
+      "ports": 5,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds105g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds105g-m2",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS105G-M2",
+      "notes": "Unmanaged. Page title: \"Omada 5-Port 2.5G Multi-Gigabit Unmanaged Desktop Switch\".",
+      "ports": 5,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds105g-m2/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds105ge",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS105GE",
+      "notes": "Unmanaged. Page title: \"Omada 5-Port Gigabit Easy Smart Switch\".",
+      "ports": 5,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds105ge/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds105gp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS105GP",
+      "notes": "Unmanaged. Page title: \"Omada 5-Port Gigabit Unmanaged Desktop Switch with 4-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 5,
+      "poe_budget_w": 65,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds105gp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds105x",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS105X",
+      "notes": "Unmanaged. Page title: \"Omada 5-Port 10G Desktop Switch\".",
+      "ports": 5,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds105x/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds106gpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS106GPP",
+      "notes": "Unmanaged. Page title: \"Omada 6-Port Gigabit Unmanaged Desktop Switch with 3-Port PoE+ and 1-Port PoE++\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 6,
+      "poe_budget_w": 64,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds106gpp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds106p",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS106P",
+      "notes": "Unmanaged. Page title: \"Omada 6-Port 10/100Mbps Unmanaged Desktop Switch with 4-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 6,
+      "poe_budget_w": 67,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds106p/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds108g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS108G",
+      "notes": "Unmanaged. Page title: \"Omada 8-Port Gigabit Unmanaged Desktop Switch\".",
+      "ports": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds108g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds108g-m2",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS108G-M2",
+      "notes": "Unmanaged. Page title: \"Omada 8-Port 2.5G Multi-Gigabit Unmanaged Desktop Switch\".",
+      "ports": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds108g-m2/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds108ge",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS108GE",
+      "notes": "Unmanaged. Page title: \"Omada 8-Port Gigabit Easy Smart Switch\".",
+      "ports": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds108ge/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds108gp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS108GP",
+      "notes": "Unmanaged. Page title: \"Omada 8-Port Gigabit Unmanaged Desktop Switch with 8-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 8,
+      "poe_budget_w": 65,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds108gp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds110gmp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS110GMP",
+      "notes": "Unmanaged. Page title: \"Omada 10-Port Gigabit Unmanaged Desktop Switch with 8-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 10,
+      "poe_budget_w": 123,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds110gmp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ds111p",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada DS111P",
+      "notes": "Unmanaged. Page title: \"Omada 8-Port 10/100Mbps + 3-Port Gigabit Unmanaged Desktop Switch with 8-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 11,
+      "poe_budget_w": 65,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds111p/",
+      "verified_on": "2026-12-19"
+    },
+    {
       "key": "tp-link-eap110-outdoor",
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
@@ -438,6 +635,38 @@
       "verified_on": "2026-12-19"
     },
     {
+      "key": "tp-link-es205g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES205G",
+      "notes": "Agile. Page title: \"Omada 5-Port Gigabit Easy Managed Switch\".",
+      "ports": 5,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es205g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es205gp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES205GP",
+      "notes": "Agile. Page title: \"Omada 5-Port Gigabit Easy Managed Switch with 4-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 5,
+      "poe_budget_w": 65,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es205gp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es206gp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES206GP",
+      "notes": "Agile. Page title: \"Omada 6-Port Gigabit Easy Managed Switch with 4-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 6,
+      "poe_budget_w": 65,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es206gp/",
+      "verified_on": "2026-12-19"
+    },
+    {
       "key": "tp-link-es206x-m2",
       "type": "net_switch",
       "manufacturer": "TP-Link",
@@ -458,6 +687,49 @@
       "verified_on": "2026-12-19"
     },
     {
+      "key": "tp-link-es208g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES208G",
+      "notes": "Agile. Page title: \"Omada 8-Port Gigabit Easy Managed Switch\".",
+      "ports": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es208g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es208gp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES208GP",
+      "notes": "Agile. Page title: \"Omada 8-Port Gigabit Easy Managed Switch with 8-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 8,
+      "poe_budget_w": 64,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es208gp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es210gmp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES210GMP",
+      "notes": "Agile. Page title: \"Omada 10-Port Gigabit Easy Managed Switch with 8-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 10,
+      "poe_budget_w": 123,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es210gmp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es210gp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES210GP",
+      "notes": "Agile. Page title: \"Omada 10-Port Gigabit Easy Managed Switch with 8-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 10,
+      "poe_budget_w": 63,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es210gp/",
+      "verified_on": "2026-12-19"
+    },
+    {
       "key": "tp-link-es210x-m2",
       "type": "net_switch",
       "manufacturer": "TP-Link",
@@ -475,6 +747,70 @@
       "ports": 10,
       "poe_budget_w": 200,
       "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es216g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES216G",
+      "notes": "Agile. Page title: \"Omada 16-Port Gigabit Easy Managed Switch\".",
+      "ports": 16,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es216g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es220gmp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES220GMP",
+      "notes": "Agile. Page title: \"Omada 20-Port Gigabit Easy Managed Switch with 16-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 20,
+      "poe_budget_w": 250,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es220gmp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es220gp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES220GP",
+      "notes": "Agile. Page title: \"Omada 20-Port Gigabit Easy Managed Switch with 16-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 20,
+      "poe_budget_w": 150,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es220gp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es224g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES224G",
+      "notes": "Agile. Page title: \"Omada 24-Port Gigabit Easy Managed Switch\".",
+      "ports": 24,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es224g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es228gmp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES228GMP",
+      "notes": "Agile. Page title: \"Omada 28-Port Gigabit Easy Managed Switch with 24-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 28,
+      "poe_budget_w": 384,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es228gmp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es228gp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES228GP",
+      "notes": "Agile. Page title: \"Omada 28-Port Gigabit Easy Managed Switch with 24-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 28,
+      "poe_budget_w": 250,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es228gp/",
       "verified_on": "2026-12-19"
     },
     {
@@ -520,6 +856,48 @@
       "name": "Omada Fusion Pro 2.5G PoE",
       "notes": "Fusion Pro series gateway, as shown on Omada's listing. No specs entered.",
       "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-fusion-gateway/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ies206g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada IES206G",
+      "notes": "Industrial. Page title: \"Omada 6-Port Gigabit Industrial Easy Managed Switch\".",
+      "ports": 6,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-industrial/ies206g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ies206gpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada IES206GPP",
+      "notes": "Industrial. Page title: \"Omada 6-Port Gigabit Industrial Easy Managed Switch with 3-Port PoE+ and 1-Port PoE++\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 6,
+      "poe_budget_w": 120,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-industrial/ies206gpp/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ies208g",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada IES208G",
+      "notes": "Industrial. Page title: \"Omada 8-Port Gigabit Industrial Easy Managed Switch\".",
+      "ports": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-industrial/ies208g/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-ies210gpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada IES210GPP",
+      "notes": "Industrial. Page title: \"Omada 10-Port Gigabit Industrial Easy Managed Switch with 6-Port PoE+ and 2-Port PoE++\". Budget is lab-tested, not guaranteed, per the page.",
+      "ports": 10,
+      "poe_budget_w": 240,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-industrial/ies210gpp/",
       "verified_on": "2026-12-19"
     },
     {

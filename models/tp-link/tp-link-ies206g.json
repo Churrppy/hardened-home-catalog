@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-ies206g",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada IES206G",
+  "notes": "Industrial. Page title: \"Omada 6-Port Gigabit Industrial Easy Managed Switch\".",
+  "ports": 6,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-industrial/ies206g/",
+  "verified_on": "2026-12-19"
+}

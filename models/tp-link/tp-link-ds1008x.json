@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-ds1008x",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada DS1008X",
+  "notes": "Unmanaged. Page title: \"Omada 8-Port 10G Unmanaged Desktop/Rackmount Switch\".",
+  "ports": 8,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1008x/",
+  "verified_on": "2026-12-19"
+}

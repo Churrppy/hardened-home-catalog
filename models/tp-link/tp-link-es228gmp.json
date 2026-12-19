@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-es228gmp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada ES228GMP",
+  "notes": "Agile. Page title: \"Omada 28-Port Gigabit Easy Managed Switch with 24-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+  "ports": 28,
+  "poe_budget_w": 384,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es228gmp/",
+  "verified_on": "2026-12-19"
+}

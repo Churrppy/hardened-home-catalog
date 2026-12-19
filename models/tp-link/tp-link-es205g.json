@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-es205g",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada ES205G",
+  "notes": "Agile. Page title: \"Omada 5-Port Gigabit Easy Managed Switch\".",
+  "ports": 5,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es205g/",
+  "verified_on": "2026-12-19"
+}

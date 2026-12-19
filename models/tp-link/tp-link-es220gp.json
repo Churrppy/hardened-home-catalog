@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-es220gp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada ES220GP",
+  "notes": "Agile. Page title: \"Omada 20-Port Gigabit Easy Managed Switch with 16-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+  "ports": 20,
+  "poe_budget_w": 150,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es220gp/",
+  "verified_on": "2026-12-19"
+}

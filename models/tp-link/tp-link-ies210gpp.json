@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-ies210gpp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada IES210GPP",
+  "notes": "Industrial. Page title: \"Omada 10-Port Gigabit Industrial Easy Managed Switch with 6-Port PoE+ and 2-Port PoE++\". Budget is lab-tested, not guaranteed, per the page.",
+  "ports": 10,
+  "poe_budget_w": 240,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-industrial/ies210gpp/",
+  "verified_on": "2026-12-19"
+}

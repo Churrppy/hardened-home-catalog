@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-ds108g-m2",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada DS108G-M2",
+  "notes": "Unmanaged. Page title: \"Omada 8-Port 2.5G Multi-Gigabit Unmanaged Desktop Switch\".",
+  "ports": 8,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds108g-m2/",
+  "verified_on": "2026-12-19"
+}

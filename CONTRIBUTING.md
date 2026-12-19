@@ -35,7 +35,10 @@ Always: `key`, `type`, `manufacturer`, `name`, `source_url`, `verified_on`. Opti
 | `net_nvr` | `storage_tb` (0–10000) |
 | any other type | none |
 
-Units: `poe_w` is the device's PoE draw in watts. `bitrate_mbps` is a recording bitrate; only enter
+Units: `ports` is the total physical port count as the product page counts it (RJ45 plus SFP; a
+combo RJ45/SFP slot counts once). If the page's own figures don't agree on a total, leave `ports`
+out and quote the page title in `notes`. `poe_budget_w` is the total PoE budget as printed; if the
+page calls it "up to" or lab-tested, say so in `notes`. `poe_w` is the device's PoE draw in watts. `bitrate_mbps` is a recording bitrate; only enter
 it if the manufacturer publishes one for a stated setting, and say which setting in `notes`.
 Allowed `type` values are listed in `tools/validate.py`. See [examples/example-model.json](examples/example-model.json).
 

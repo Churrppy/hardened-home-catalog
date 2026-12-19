@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-es206gp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada ES206GP",
+  "notes": "Agile. Page title: \"Omada 6-Port Gigabit Easy Managed Switch with 4-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+  "ports": 6,
+  "poe_budget_w": 65,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-agile/es206gp/",
+  "verified_on": "2026-12-19"
+}

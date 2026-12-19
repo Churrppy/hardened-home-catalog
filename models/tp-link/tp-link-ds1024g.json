@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-ds1024g",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada DS1024G",
+  "notes": "Unmanaged. Page title: \"Omada 24-Port Gigabit Unmanaged Rackmount Switch\".",
+  "ports": 24,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds1024g/",
+  "verified_on": "2026-12-19"
+}

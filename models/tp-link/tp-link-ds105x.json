@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-ds105x",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada DS105X",
+  "notes": "Unmanaged. Page title: \"Omada 5-Port 10G Desktop Switch\".",
+  "ports": 5,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds105x/",
+  "verified_on": "2026-12-19"
+}

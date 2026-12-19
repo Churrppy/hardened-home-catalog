@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-ds106p",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada DS106P",
+  "notes": "Unmanaged. Page title: \"Omada 6-Port 10/100Mbps Unmanaged Desktop Switch with 4-Port PoE+\". Budget is lab-tested, not guaranteed, per the page.",
+  "ports": 6,
+  "poe_budget_w": 67,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-unmanaged/ds106p/",
+  "verified_on": "2026-12-19"
+}
