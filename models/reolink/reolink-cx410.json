@@ -1,0 +1,13 @@
+{
+  "key": "reolink-cx410",
+  "type": "cam_bullet",
+  "manufacturer": "Reolink",
+  "name": "CX410",
+  "notes": "Form not stated on page; entered as bullet. ColorX, no IR figure given. Bitrate is mainstream default. PoE 802.3af; draw not stated (DC <12W). Page says discontinued.",
+  "fov": 89,
+  "res_w": 2560,
+  "res_h": 1440,
+  "bitrate_mbps": 5.12,
+  "source_url": "https://reolink.com/product/cx410/",
+  "verified_on": "2026-12-19"
+}

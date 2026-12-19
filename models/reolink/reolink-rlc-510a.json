@@ -1,0 +1,13 @@
+{
+  "key": "reolink-rlc-510a",
+  "type": "cam_bullet",
+  "manufacturer": "Reolink",
+  "name": "RLC-510A",
+  "notes": "Form not stated on page; entered as bullet. Bitrate is mainstream default. PoE 802.3af; draw not stated (DC <12W). Page says discontinued.",
+  "fov": 80,
+  "res_w": 2560,
+  "res_h": 1920,
+  "bitrate_mbps": 6.144,
+  "source_url": "https://reolink.com/product/rlc-510a/",
+  "verified_on": "2026-12-19"
+}

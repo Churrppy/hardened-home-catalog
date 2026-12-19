@@ -1,0 +1,13 @@
+{
+  "key": "reolink-duo-3-poe",
+  "type": "cam_bullet",
+  "manufacturer": "Reolink",
+  "name": "Duo 3 PoE",
+  "notes": "Form not stated on page; entered as bullet. Dual-lens 180° panoramic; resolution is the combined 16MP output. Bitrate is mainstream default. PoE 802.3af; draw not stated (DC <12W).",
+  "fov": 180,
+  "res_w": 7680,
+  "res_h": 2160,
+  "bitrate_mbps": 8.192,
+  "source_url": "https://reolink.com/product/reolink-duo-3-poe/",
+  "verified_on": "2026-12-19"
+}

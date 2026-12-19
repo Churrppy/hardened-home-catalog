@@ -1,0 +1,13 @@
+{
+  "key": "reolink-rlc-842a",
+  "type": "cam_bullet",
+  "manufacturer": "Reolink",
+  "name": "RLC-842A",
+  "notes": "Form not stated on page; entered as bullet. 5x zoom; FOV is the wide end of 105°-31°. Bitrate is mainstream default. PoE 802.3af; draw not stated. Page says discontinued.",
+  "fov": 105,
+  "res_w": 3840,
+  "res_h": 2160,
+  "bitrate_mbps": 6.144,
+  "source_url": "https://reolink.com/product/rlc-842a/",
+  "verified_on": "2026-12-19"
+}
