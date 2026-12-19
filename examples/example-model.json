@@ -1,0 +1,9 @@
+{
+  "key": "example-maker-dome-1",
+  "type": "cam_dome",
+  "manufacturer": "Example Maker",
+  "name": "Dome 1 (fictional)",
+  "notes": "FORMAT EXAMPLE ONLY. Fictional product, no real specs. Add spec fields from a real datasheet: fov, range_m, res_w, res_h, bitrate_mbps, poe_w.",
+  "source_url": "https://example.com/datasheet",
+  "verified_on": "2026-01-01"
+}

@@ -1,0 +1,47 @@
+name: catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Unit tests
+        run: python -m unittest discover -s tests
+      - name: Validate models and build the feed
+        run: python tools/build.py --out "$RUNNER_TEMP/catalog.json"
+
+  publish:
+    # Regenerate catalog.json after a merge. Pull requests never write.
+    if: github.event_name == 'push'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python tools/build.py
+      - name: Commit catalog.json if it changed
+        run: |
+          if git diff --quiet -- catalog.json; then
+            echo "catalog.json already up to date"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add catalog.json
+            git commit -m "Rebuild catalog.json"
+            git push
+          fi
