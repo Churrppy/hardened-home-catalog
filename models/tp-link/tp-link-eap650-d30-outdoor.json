@@ -3,7 +3,17 @@
   "type": "ap_outdoor",
   "manufacturer": "TP-Link",
   "name": "Omada EAP650 D30-Outdoor",
-  "notes": "Outdoor; Wi-Fi 6 dual-band, 30° directional, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+  "notes": "Outdoor; Wi-Fi 6 dual-band, 30° directional. Radios: tx = highest US power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+  "radios": {
+    "2.4": {
+      "tx": 30,
+      "gain": 0
+    },
+    "5": {
+      "tx": 30,
+      "gain": 0
+    }
+  },
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap650-d30-outdoor/",
   "verified_on": "2026-12-19"
 }

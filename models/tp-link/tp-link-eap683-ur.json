@@ -3,7 +3,17 @@
   "type": "ap_ceiling",
   "manufacturer": "TP-Link",
   "name": "Omada EAP683 UR",
-  "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+  "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+  "radios": {
+    "2.4": {
+      "tx": 26,
+      "gain": 0
+    },
+    "5": {
+      "tx": 26,
+      "gain": 0
+    }
+  },
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap683-ur/",
   "verified_on": "2026-12-19"
 }

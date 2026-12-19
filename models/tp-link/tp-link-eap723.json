@@ -3,7 +3,17 @@
   "type": "ap_ceiling",
   "manufacturer": "TP-Link",
   "name": "Omada EAP723",
-  "notes": "Ceiling mount; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+  "notes": "Ceiling mount; Wi-Fi 7 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+  "radios": {
+    "2.4": {
+      "tx": 25,
+      "gain": 0
+    },
+    "5": {
+      "tx": 25,
+      "gain": 0
+    }
+  },
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap723/",
   "verified_on": "2026-12-19"
 }

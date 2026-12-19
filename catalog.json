@@ -225,8 +225,14 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP110-Outdoor",
-      "notes": "Outdoor; Wi-Fi 4 (N300), single-band 2.4 GHz, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 4 (N300), single-band 2.4 GHz. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 22,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap110-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -234,8 +240,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP225",
-      "notes": "Ceiling mount; Wi-Fi 5 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 5 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 24,
+          "gain": 0
+        },
+        "5": {
+          "tx": 22,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap225/",
       "verified_on": "2026-12-19"
     },
     {
@@ -243,8 +259,18 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP225-Outdoor",
-      "notes": "Outdoor; Wi-Fi 5 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 5 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 0
+        },
+        "5": {
+          "tx": 22,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap225-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -252,8 +278,18 @@
       "type": "ap_wall",
       "manufacturer": "TP-Link",
       "name": "Omada EAP235-Wall",
-      "notes": "Wall plate; Wi-Fi 5 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "notes": "Wall plate; Wi-Fi 5 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 21,
+          "gain": 0
+        },
+        "5": {
+          "tx": 21,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/eap235-wall/",
       "verified_on": "2026-12-19"
     },
     {
@@ -261,8 +297,18 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP603-Outdoor",
-      "notes": "Outdoor; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 6 dual-band. Radios: tx = highest FCC conducted power per band; gain 0, so antenna gain is not added and signal is understated.",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 27,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap603-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -270,8 +316,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP610",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap610/",
       "verified_on": "2026-12-19"
     },
     {
@@ -279,8 +335,18 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP610-Outdoor",
-      "notes": "Outdoor; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap610-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -288,8 +354,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP613",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap613/",
       "verified_on": "2026-12-19"
     },
     {
@@ -297,8 +373,18 @@
       "type": "ap_wall",
       "manufacturer": "TP-Link",
       "name": "Omada EAP615-Wall",
-      "notes": "Wall plate; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "notes": "Wall plate; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 21,
+          "gain": 0
+        },
+        "5": {
+          "tx": 21,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/eap615-wall/",
       "verified_on": "2026-12-19"
     },
     {
@@ -306,8 +392,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP620 HD",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap620-hd/",
       "verified_on": "2026-12-19"
     },
     {
@@ -315,8 +411,18 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP625-Outdoor HD",
-      "notes": "Outdoor; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/",
       "verified_on": "2026-12-19"
     },
     {
@@ -324,8 +430,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP650",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 26,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap650/",
       "verified_on": "2026-12-19"
     },
     {
@@ -333,8 +449,18 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP650 D120-Outdoor",
-      "notes": "Outdoor; Wi-Fi 6 dual-band, 120° directional, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 6 dual-band, 120° directional. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 30,
+          "gain": 0
+        },
+        "5": {
+          "tx": 30,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap650-d120-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -342,8 +468,18 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP650 D30-Outdoor",
-      "notes": "Outdoor; Wi-Fi 6 dual-band, 30° directional, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 6 dual-band, 30° directional. Radios: tx = highest US power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 30,
+          "gain": 0
+        },
+        "5": {
+          "tx": 30,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap650-d30-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -351,8 +487,18 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP650-Outdoor",
-      "notes": "Outdoor; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap650-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -360,8 +506,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP653",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap653/",
       "verified_on": "2026-12-19"
     },
     {
@@ -369,8 +525,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP653 UR",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 26,
+          "gain": 0
+        },
+        "5": {
+          "tx": 27,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap653-ur/",
       "verified_on": "2026-12-19"
     },
     {
@@ -378,8 +544,18 @@
       "type": "ap_wall",
       "manufacturer": "TP-Link",
       "name": "Omada EAP655-Wall",
-      "notes": "Wall plate; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "notes": "Wall plate; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 21,
+          "gain": 0
+        },
+        "5": {
+          "tx": 21,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/eap655-wall/",
       "verified_on": "2026-12-19"
     },
     {
@@ -387,8 +563,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP660 HD",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 22,
+          "gain": 0
+        },
+        "5": {
+          "tx": 22,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap660-hd/",
       "verified_on": "2026-12-19"
     },
     {
@@ -396,8 +582,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP670",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 28,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap670/",
       "verified_on": "2026-12-19"
     },
     {
@@ -405,8 +601,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP673",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 28,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap673/",
       "verified_on": "2026-12-19"
     },
     {
@@ -414,8 +620,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP683 UR",
-      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 26,
+          "gain": 0
+        },
+        "5": {
+          "tx": 26,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap683-ur/",
       "verified_on": "2026-12-19"
     },
     {
@@ -423,8 +639,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP720",
-      "notes": "Ceiling mount; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 7 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap720/",
       "verified_on": "2026-12-19"
     },
     {
@@ -432,8 +658,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP723",
-      "notes": "Ceiling mount; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 7 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap723/",
       "verified_on": "2026-12-19"
     },
     {
@@ -441,8 +677,18 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP725-Outdoor",
-      "notes": "Outdoor; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 7 dual-band. Radios: tx = highest FCC conducted power per band; gain 0, so antenna gain is not added and signal is understated.",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 26,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap725-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -450,8 +696,18 @@
       "type": "ap_wall",
       "manufacturer": "TP-Link",
       "name": "Omada EAP725-Wall",
-      "notes": "Wall plate; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "notes": "Wall plate; Wi-Fi 7 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 0
+        },
+        "5": {
+          "tx": 24,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/eap725-wall/",
       "verified_on": "2026-12-19"
     },
     {
@@ -459,8 +715,18 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP727",
-      "notes": "Ceiling mount; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 7 dual-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 26,
+          "gain": 0
+        },
+        "5": {
+          "tx": 27,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap727/",
       "verified_on": "2026-12-19"
     },
     {
@@ -468,8 +734,22 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP770",
-      "notes": "Ceiling mount; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        },
+        "6": {
+          "tx": 23,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap770/",
       "verified_on": "2026-12-19"
     },
     {
@@ -477,8 +757,22 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP772",
-      "notes": "Ceiling mount; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        },
+        "6": {
+          "tx": 23,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap772/",
       "verified_on": "2026-12-19"
     },
     {
@@ -486,8 +780,22 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP772-Outdoor",
-      "notes": "Outdoor; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 7 tri-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        },
+        "6": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap772-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -495,8 +803,22 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP773",
-      "notes": "Ceiling mount; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        },
+        "6": {
+          "tx": 23,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap773/",
       "verified_on": "2026-12-19"
     },
     {
@@ -504,8 +826,22 @@
       "type": "ap_outdoor",
       "manufacturer": "TP-Link",
       "name": "Omada EAP775-Outdoor",
-      "notes": "Outdoor; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "notes": "Outdoor; Wi-Fi 7 tri-band. Radios: tx = highest FCC conducted power per band; gain 0, so antenna gain is not added and signal is understated.",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 25,
+          "gain": 0
+        },
+        "6": {
+          "tx": 25,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap775-outdoor/",
       "verified_on": "2026-12-19"
     },
     {
@@ -513,8 +849,22 @@
       "type": "ap_wall",
       "manufacturer": "TP-Link",
       "name": "Omada EAP775-Wall",
-      "notes": "Wall plate; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "notes": "Wall plate; Wi-Fi 7 tri-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 22,
+          "gain": 0
+        },
+        "5": {
+          "tx": 22,
+          "gain": 0
+        },
+        "6": {
+          "tx": 22,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/eap775-wall/",
       "verified_on": "2026-12-19"
     },
     {
@@ -522,8 +872,22 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP783",
-      "notes": "Ceiling mount; Wi-Fi 7 tri-band (BE22000), as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band (BE22000). Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+      "radios": {
+        "2.4": {
+          "tx": 28,
+          "gain": 0
+        },
+        "5": {
+          "tx": 28,
+          "gain": 0
+        },
+        "6": {
+          "tx": 28,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap783/",
       "verified_on": "2026-12-19"
     },
     {
@@ -531,8 +895,22 @@
       "type": "ap_ceiling",
       "manufacturer": "TP-Link",
       "name": "Omada EAP787",
-      "notes": "Ceiling mount; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+      "radios": {
+        "2.4": {
+          "tx": 25,
+          "gain": 0
+        },
+        "5": {
+          "tx": 29,
+          "gain": 0
+        },
+        "6": {
+          "tx": 23,
+          "gain": 0
+        }
+      },
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap787/",
       "verified_on": "2026-12-19"
     },
     {

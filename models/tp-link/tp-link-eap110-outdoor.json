@@ -3,7 +3,13 @@
   "type": "ap_outdoor",
   "manufacturer": "TP-Link",
   "name": "Omada EAP110-Outdoor",
-  "notes": "Outdoor; Wi-Fi 4 (N300), single-band 2.4 GHz, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+  "notes": "Outdoor; Wi-Fi 4 (N300), single-band 2.4 GHz. Radios: tx = highest power the page lists per band (no region label); gain 0 (inclusion of antenna gain not stated).",
+  "radios": {
+    "2.4": {
+      "tx": 22,
+      "gain": 0
+    }
+  },
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap110-outdoor/",
   "verified_on": "2026-12-19"
 }

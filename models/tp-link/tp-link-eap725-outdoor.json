@@ -3,7 +3,17 @@
   "type": "ap_outdoor",
   "manufacturer": "TP-Link",
   "name": "Omada EAP725-Outdoor",
-  "notes": "Outdoor; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+  "notes": "Outdoor; Wi-Fi 7 dual-band. Radios: tx = highest FCC conducted power per band; gain 0, so antenna gain is not added and signal is understated.",
+  "radios": {
+    "2.4": {
+      "tx": 25,
+      "gain": 0
+    },
+    "5": {
+      "tx": 26,
+      "gain": 0
+    }
+  },
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/eap725-outdoor/",
   "verified_on": "2026-12-19"
 }

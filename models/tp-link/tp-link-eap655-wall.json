@@ -3,7 +3,17 @@
   "type": "ap_wall",
   "manufacturer": "TP-Link",
   "name": "Omada EAP655-Wall",
-  "notes": "Wall plate; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+  "notes": "Wall plate; Wi-Fi 6 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+  "radios": {
+    "2.4": {
+      "tx": 21,
+      "gain": 0
+    },
+    "5": {
+      "tx": 21,
+      "gain": 0
+    }
+  },
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/eap655-wall/",
   "verified_on": "2026-12-19"
 }

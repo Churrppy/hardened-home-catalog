@@ -3,7 +3,17 @@
   "type": "ap_ceiling",
   "manufacturer": "TP-Link",
   "name": "Omada EAP225",
-  "notes": "Ceiling mount; Wi-Fi 5 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
-  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+  "notes": "Ceiling mount; Wi-Fi 5 dual-band. Radios: tx = highest FCC power the page lists per band; gain 0 (page doesn't say if it includes antenna gain).",
+  "radios": {
+    "2.4": {
+      "tx": 24,
+      "gain": 0
+    },
+    "5": {
+      "tx": 22,
+      "gain": 0
+    }
+  },
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/eap225/",
   "verified_on": "2026-12-19"
 }
