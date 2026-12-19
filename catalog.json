@@ -1,4 +1,49 @@
 {
   "schema": "hh-catalog/1",
-  "models": []
+  "models": [
+    {
+      "key": "reolink-rlc-820a",
+      "type": "cam_turret",
+      "manufacturer": "Reolink",
+      "name": "RLC-820A",
+      "notes": "FOV is horizontal (vertical 44°). Bitrate is the mainstream default, 6144 Kbps at 25 fps. PoE 802.3af; page gives <12W only under DC power.",
+      "fov": 87,
+      "res_w": 3840,
+      "res_h": 2160,
+      "bitrate_mbps": 6.144,
+      "source_url": "https://reolink.com/product/rlc-820a/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "reolink-rln8-410",
+      "type": "net_nvr",
+      "manufacturer": "Reolink",
+      "name": "RLN8-410",
+      "notes": "8 PoE ports, 802.3af/at, max 25W per port; total PoE budget not stated. Storage up to 16TB (8TB per HDD); installed drive varies by variant.",
+      "source_url": "https://reolink.com/product/rln8-410/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2008p",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2008P",
+      "notes": "Ports 1-4 are PoE+ (up to 30W each). 62W budget is lab-tested, not guaranteed, per the page. Same budget on hardware V3.20 and V3.30.",
+      "ports": 8,
+      "poe_budget_w": 62,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-access/sg2008p/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "ubiquiti-usw-lite-8-poe",
+      "type": "net_switch_poe",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Lite 8 PoE",
+      "notes": "4 PoE+ ports, 30W max each. 52W is the listed Total PoE Availability; the page states no adapter condition. Max draw 8W without PoE output, 60W with.",
+      "ports": 8,
+      "poe_budget_w": 52,
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-lite-8-poe",
+      "verified_on": "2026-12-19"
+    }
+  ]
 }

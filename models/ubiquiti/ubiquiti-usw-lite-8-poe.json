@@ -1,0 +1,11 @@
+{
+  "key": "ubiquiti-usw-lite-8-poe",
+  "type": "net_switch_poe",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Lite 8 PoE",
+  "notes": "4 PoE+ ports, 30W max each. 52W is the listed Total PoE Availability; the page states no adapter condition. Max draw 8W without PoE output, 60W with.",
+  "ports": 8,
+  "poe_budget_w": 52,
+  "source_url": "https://techspecs.ui.com/unifi/switching/usw-lite-8-poe",
+  "verified_on": "2026-12-19"
+}

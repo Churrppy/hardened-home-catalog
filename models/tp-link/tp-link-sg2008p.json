@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sg2008p",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG2008P",
+  "notes": "Ports 1-4 are PoE+ (up to 30W each). 62W budget is lab-tested, not guaranteed, per the page. Same budget on hardware V3.20 and V3.30.",
+  "ports": 8,
+  "poe_budget_w": 62,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-access/sg2008p/",
+  "verified_on": "2026-12-19"
+}
