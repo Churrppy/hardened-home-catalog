@@ -1,0 +1,10 @@
+{
+  "key": "reolink-rln36",
+  "type": "net_nvr",
+  "manufacturer": "Reolink",
+  "name": "RLN36",
+  "notes": "No PoE ports: 4 x 10/100/1000 RJ-45 for IP cameras, so cameras need PoE from a switch. 36 channels. Up to 48TB (16TB per HDD), 3 SATA bays.",
+  "storage_tb": 48,
+  "source_url": "https://reolink.com/product/rln36/",
+  "verified_on": "2026-12-19"
+}

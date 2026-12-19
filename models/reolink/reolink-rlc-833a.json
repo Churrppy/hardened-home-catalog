@@ -1,0 +1,13 @@
+{
+  "key": "reolink-rlc-833a",
+  "type": "cam_dome",
+  "manufacturer": "Reolink",
+  "name": "RLC-833A",
+  "notes": "Varifocal 2.8-8mm; FOV is the wide end of 94°-50° horizontal. Bitrate is the mainstream default. PoE 802.3af; draw not stated (DC <12W). Page says discontinued.",
+  "fov": 94,
+  "res_w": 3840,
+  "res_h": 2160,
+  "bitrate_mbps": 6.144,
+  "source_url": "https://reolink.com/product/rlc-833a/",
+  "verified_on": "2026-12-19"
+}

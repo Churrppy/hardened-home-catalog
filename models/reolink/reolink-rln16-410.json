@@ -1,0 +1,10 @@
+{
+  "key": "reolink-rln16-410",
+  "type": "net_nvr",
+  "manufacturer": "Reolink",
+  "name": "RLN16-410",
+  "notes": "16 PoE ports, 802.3af/at, max 25W per port; total PoE budget not stated. Page gives 16 and 24 channels in different places. Up to 16TB (8TB per HDD), 2 SATA bays.",
+  "storage_tb": 16,
+  "source_url": "https://reolink.com/product/rln16-410/",
+  "verified_on": "2026-12-19"
+}

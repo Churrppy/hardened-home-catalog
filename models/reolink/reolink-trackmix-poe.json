@@ -1,0 +1,13 @@
+{
+  "key": "reolink-trackmix-poe",
+  "type": "cam_ptz",
+  "manufacturer": "Reolink",
+  "name": "TrackMix PoE",
+  "notes": "Dual-lens PTZ; FOV is the wide end of 104°-38° horizontal; resolution is the combined output. Bitrate is the mainstream default. PoE 802.3af; draw not stated (DC <12W).",
+  "fov": 104,
+  "res_w": 3840,
+  "res_h": 2160,
+  "bitrate_mbps": 6.144,
+  "source_url": "https://reolink.com/product/reolink-trackmix-poe/",
+  "verified_on": "2026-12-19"
+}

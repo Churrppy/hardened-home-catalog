@@ -1,0 +1,13 @@
+{
+  "key": "reolink-rlc-1212a",
+  "type": "cam_bullet",
+  "manufacturer": "Reolink",
+  "name": "RLC-1212A",
+  "notes": "Bitrate is the mainstream default at 20 fps. PoE 802.3af; draw not stated (DC <12W).",
+  "fov": 97,
+  "res_w": 4512,
+  "res_h": 2512,
+  "bitrate_mbps": 8.192,
+  "source_url": "https://reolink.com/product/rlc-1212a/",
+  "verified_on": "2026-12-19"
+}

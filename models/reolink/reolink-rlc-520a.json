@@ -1,0 +1,12 @@
+{
+  "key": "reolink-rlc-520a",
+  "type": "cam_dome",
+  "manufacturer": "Reolink",
+  "name": "RLC-520A",
+  "notes": "Two lens variants: 4.0mm 80° and 2.8mm 100° horizontal, so FOV is left unset. Bitrate is mainstream default at 25 fps. PoE 802.3af; PoE draw not stated (DC <12W).",
+  "res_w": 2560,
+  "res_h": 1920,
+  "bitrate_mbps": 6.144,
+  "source_url": "https://reolink.com/product/rlc-520a/",
+  "verified_on": "2026-12-19"
+}
