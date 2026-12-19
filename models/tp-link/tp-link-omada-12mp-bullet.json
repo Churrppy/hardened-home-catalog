@@ -1,0 +1,14 @@
+{
+  "key": "tp-link-omada-12mp-bullet",
+  "type": "cam_bullet",
+  "manufacturer": "TP-Link",
+  "name": "Omada 12MP Bullet PoE Security Camera",
+  "notes": "Max PoE 12.9W (802.3af/at). 4mm lens: FOV horizontal, vertical 49.2°. Bitrate: page's 24/7 recording calculations assume 8 Mbps max.",
+  "poe_w": 12.9,
+  "fov": 101.5,
+  "res_w": 4512,
+  "res_h": 2512,
+  "bitrate_mbps": 8,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-camera/omada-12mp-bullet/",
+  "verified_on": "2026-12-19"
+}

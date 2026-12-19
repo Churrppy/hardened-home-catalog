@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sg2428p",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG2428P",
+  "notes": "Access series. Listing card: \"Omada Access 28-Port Gigabit Switch with 24-Port PoE+\".",
+  "ports": 28,
+  "poe_budget_w": 250,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

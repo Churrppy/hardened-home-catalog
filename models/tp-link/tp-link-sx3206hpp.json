@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sx3206hpp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SX3206HPP",
+  "notes": "Access Max series. Listing card: \"Omada 6-Port 10GE L2+ Managed Switch with 4-Port PoE++\".",
+  "ports": 6,
+  "poe_budget_w": 200,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

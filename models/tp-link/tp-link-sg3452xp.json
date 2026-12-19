@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sg3452xp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG3452XP",
+  "notes": "Access Plus series. Listing card: \"Omada Access Plus 48-Port Gigabit and 4-Port 10GE SFP+ Switch with 48-Port PoE+\".",
+  "ports": 52,
+  "poe_budget_w": 500,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

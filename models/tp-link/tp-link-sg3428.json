@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-sg3428",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG3428",
+  "notes": "Access series. Listing card: \"Omada Access 24-Port Gigabit Switch with 4 SFP Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

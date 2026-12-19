@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-eap775-wall",
+  "type": "ap_wall",
+  "manufacturer": "TP-Link",
+  "name": "Omada EAP775-Wall",
+  "notes": "Wall plate; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+  "verified_on": "2026-12-19"
+}

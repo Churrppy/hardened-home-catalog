@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-sg3210x-m2",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG3210X-M2",
+  "notes": "Access Pro series. Listing card: \"Omada Access Pro 8-Port 2.5G Switch with 2× 10G SFP+ Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

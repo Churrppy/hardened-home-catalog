@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sg3210xhp-m2",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG3210XHP-M2",
+  "notes": "Access Pro series. Listing card: \"Omada Access Pro 8-Port 2.5G and 2-Port 10GE SFP+ Switch with 8-Port PoE+\".",
+  "ports": 10,
+  "poe_budget_w": 240,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

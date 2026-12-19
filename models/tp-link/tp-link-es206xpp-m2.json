@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-es206xpp-m2",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada ES206XPP-M2",
+  "notes": "Agile series. Listing card: \"Omada 5-Port 2.5G BASE-T and 1-Port 10GE SFP+ Easy Managed Switch with 4-Port PoE++\".",
+  "ports": 6,
+  "poe_budget_w": 120,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

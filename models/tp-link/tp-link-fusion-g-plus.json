@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-fusion-g-plus",
+  "type": "net_gateway",
+  "manufacturer": "TP-Link",
+  "name": "Omada Fusion G+",
+  "notes": "Fusion series gateway, as shown on Omada's listing. No specs entered.",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-fusion-gateway/",
+  "verified_on": "2026-12-19"
+}

@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-sg5428x",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG5428X",
+  "notes": "Access Plus series. Listing card: \"Omada 24-Port Gigabit Stackable Lite L3 Managed Switch with 4× 10G Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-s6500-24mpp4y",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada S6500-24MPP4Y",
+  "notes": "Campus series. Listing card: \"Omada Campus 24-Port 2.5G Stackable L3 Managed PoE++ Switch with 4× 25G Slots\". Card prints no PoE budget.",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sg2210mp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG2210MP",
+  "notes": "Access series. Listing card: \"Omada Access 10-Port Gigabit Switch with 8-Port PoE+\".",
+  "ports": 10,
+  "poe_budget_w": 150,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

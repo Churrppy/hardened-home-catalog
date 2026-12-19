@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sg3428xmp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG3428XMP",
+  "notes": "Access Plus series. Listing card: \"Omada Access Plus 24-Port Gigabit and 4-Port 10GE SFP+ Switch with 24-Port PoE+\".",
+  "ports": 28,
+  "poe_budget_w": 384,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-sg5428xmpp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG5428XMPP",
+  "notes": "Access Plus series. Listing card: \"Omada 24-Port Gigabit Stackable Lite L3 Managed PoE++ Switch with 4× 10G Slots\".",
+  "poe_budget_w": 500,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

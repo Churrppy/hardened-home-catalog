@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-fusion-pro-2.5g",
+  "type": "net_gateway",
+  "manufacturer": "TP-Link",
+  "name": "Omada Fusion Pro 2.5G",
+  "notes": "Fusion Pro series gateway, as shown on Omada's listing. No specs entered.",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-fusion-gateway/",
+  "verified_on": "2026-12-19"
+}

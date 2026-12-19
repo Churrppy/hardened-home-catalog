@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-es206x-m2",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada ES206X-M2",
+  "notes": "Agile series. Listing card: \"Omada 5-Port 2.5GBASE-T Easy Managed Switch with 1 10GE SFP+ Slot\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

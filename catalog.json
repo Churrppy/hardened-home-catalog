@@ -24,6 +24,671 @@
       "verified_on": "2026-12-19"
     },
     {
+      "key": "tp-link-eap110-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP110-Outdoor",
+      "notes": "Outdoor; Wi-Fi 4 (N300), single-band 2.4 GHz, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap225",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP225",
+      "notes": "Ceiling mount; Wi-Fi 5 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap225-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP225-Outdoor",
+      "notes": "Outdoor; Wi-Fi 5 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap235-wall",
+      "type": "ap_wall",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP235-Wall",
+      "notes": "Wall plate; Wi-Fi 5 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap603-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP603-Outdoor",
+      "notes": "Outdoor; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap610",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP610",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap610-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP610-Outdoor",
+      "notes": "Outdoor; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap613",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP613",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap615-wall",
+      "type": "ap_wall",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP615-Wall",
+      "notes": "Wall plate; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap620-hd",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP620 HD",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap625-outdoor-hd",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP625-Outdoor HD",
+      "notes": "Outdoor; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap650",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP650",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap650-d120-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP650 D120-Outdoor",
+      "notes": "Outdoor; Wi-Fi 6 dual-band, 120° directional, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap650-d30-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP650 D30-Outdoor",
+      "notes": "Outdoor; Wi-Fi 6 dual-band, 30° directional, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap650-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP650-Outdoor",
+      "notes": "Outdoor; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap653",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP653",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap653-ur",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP653 UR",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap655-wall",
+      "type": "ap_wall",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP655-Wall",
+      "notes": "Wall plate; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap660-hd",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP660 HD",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap670",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP670",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap673",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP673",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap683-ur",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP683 UR",
+      "notes": "Ceiling mount; Wi-Fi 6 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap720",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP720",
+      "notes": "Ceiling mount; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap723",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP723",
+      "notes": "Ceiling mount; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap725-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP725-Outdoor",
+      "notes": "Outdoor; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap725-wall",
+      "type": "ap_wall",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP725-Wall",
+      "notes": "Wall plate; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap727",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP727",
+      "notes": "Ceiling mount; Wi-Fi 7 dual-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap770",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP770",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap772",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP772",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap772-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP772-Outdoor",
+      "notes": "Outdoor; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap773",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP773",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap775-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP775-Outdoor",
+      "notes": "Outdoor; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap775-wall",
+      "type": "ap_wall",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP775-Wall",
+      "notes": "Wall plate; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-wall-plate/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap783",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP783",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band (BE22000), as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-eap787",
+      "type": "ap_ceiling",
+      "manufacturer": "TP-Link",
+      "name": "Omada EAP787",
+      "notes": "Ceiling mount; Wi-Fi 7 tri-band, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-ceiling-mount/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er605",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER605",
+      "notes": "Wired gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er703wp-4g-outdoor",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER703WP-4G-Outdoor",
+      "notes": "4G Wi-Fi gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er706w",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER706W",
+      "notes": "Wi-Fi gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er706w-4g",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER706W-4G",
+      "notes": "4G Wi-Fi gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er706wp-4g",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER706WP-4G",
+      "notes": "4G Wi-Fi gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er707-m2",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER707-M2",
+      "notes": "Wired gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er7206",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER7206",
+      "notes": "Wired gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er7212pc",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER7212PC",
+      "notes": "Integrated gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er7406",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER7406",
+      "notes": "Wired gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er7412-m2",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER7412-M2",
+      "notes": "Wired gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-er8411",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada ER8411",
+      "notes": "Wired gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-router/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es206x-m2",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES206X-M2",
+      "notes": "Agile series. Listing card: \"Omada 5-Port 2.5GBASE-T Easy Managed Switch with 1 10GE SFP+ Slot\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es206xpp-m2",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES206XPP-M2",
+      "notes": "Agile series. Listing card: \"Omada 5-Port 2.5G BASE-T and 1-Port 10GE SFP+ Easy Managed Switch with 4-Port PoE++\".",
+      "ports": 6,
+      "poe_budget_w": 120,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es210x-m2",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES210X-M2",
+      "notes": "Agile series. Listing card: \"Omada 8-Port 2.5G BASE-T Easy Managed Switch with 2 10GE SFP+ Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-es210xpp-m2",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada ES210XPP-M2",
+      "notes": "Agile series. Listing card: \"Omada 8-Port 2.5G + 2-Port 10G Easy Managed Switch with 8-Port PoE++\".",
+      "ports": 10,
+      "poe_budget_w": 200,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-fusion-2.5g",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada Fusion 2.5G",
+      "notes": "Fusion series gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-fusion-gateway/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-fusion-2.5g-poe",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada Fusion 2.5G PoE",
+      "notes": "Fusion series gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-fusion-gateway/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-fusion-g-plus",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada Fusion G+",
+      "notes": "Fusion series gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-fusion-gateway/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-fusion-pro-2.5g",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada Fusion Pro 2.5G",
+      "notes": "Fusion Pro series gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-fusion-gateway/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-fusion-pro-2.5g-poe",
+      "type": "net_gateway",
+      "manufacturer": "TP-Link",
+      "name": "Omada Fusion Pro 2.5G PoE",
+      "notes": "Fusion Pro series gateway, as shown on Omada's listing. No specs entered.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-fusion-gateway/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-omada-12mp-bullet",
+      "type": "cam_bullet",
+      "manufacturer": "TP-Link",
+      "name": "Omada 12MP Bullet PoE Security Camera",
+      "notes": "Max PoE 12.9W (802.3af/at). 4mm lens: FOV horizontal, vertical 49.2°. Bitrate: page's 24/7 recording calculations assume 8 Mbps max.",
+      "poe_w": 12.9,
+      "fov": 101.5,
+      "res_w": 4512,
+      "res_h": 2512,
+      "bitrate_mbps": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-camera/omada-12mp-bullet/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-omada-12mp-turret",
+      "type": "cam_turret",
+      "manufacturer": "TP-Link",
+      "name": "Omada 12MP Turret PoE Security Camera",
+      "notes": "Max PoE 14W (802.3af/at). 4mm lens: FOV horizontal, vertical 49.2°. Bitrate: page's 24/7 recording calculations assume 8 Mbps max.",
+      "poe_w": 14,
+      "fov": 101.5,
+      "res_w": 4512,
+      "res_h": 2512,
+      "bitrate_mbps": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-camera/omada-12mp-turret/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-omada-5mp-bullet",
+      "type": "cam_bullet",
+      "manufacturer": "TP-Link",
+      "name": "Omada 5MP Bullet PoE Security Camera",
+      "notes": "Max PoE 8.7W (802.3af/at). 4mm lens: FOV horizontal, vertical 48°. Main stream up to 6144 Kbps; page gives no planning bitrate.",
+      "poe_w": 8.7,
+      "fov": 92,
+      "res_w": 2880,
+      "res_h": 1620,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-camera/omada-5mp-bullet/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-omada-5mp-turret",
+      "type": "cam_turret",
+      "manufacturer": "TP-Link",
+      "name": "Omada 5MP Turret PoE Security Camera",
+      "notes": "Max PoE 8.7W (802.3af/at). 4mm lens: FOV horizontal, vertical 48°. Main stream up to 6144 Kbps; page gives no planning bitrate.",
+      "poe_w": 8.7,
+      "fov": 92,
+      "res_w": 2880,
+      "res_h": 1620,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-camera/omada-5mp-turret/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-omada-8mp-bullet",
+      "type": "cam_bullet",
+      "manufacturer": "TP-Link",
+      "name": "Omada 8MP Bullet PoE Security Camera",
+      "notes": "Max PoE 12W (802.3af/at). 4mm lens: FOV horizontal, vertical 46°. Bitrate: page's 24/7 recording calculations assume 8 Mbps max.",
+      "poe_w": 12,
+      "fov": 88,
+      "res_w": 3840,
+      "res_h": 2160,
+      "bitrate_mbps": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-camera/omada-8mp-bullet/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-omada-8mp-turret",
+      "type": "cam_turret",
+      "manufacturer": "TP-Link",
+      "name": "Omada 8MP Turret PoE Security Camera",
+      "notes": "Max PoE 12.5W (802.3af/at). 4mm lens: FOV horizontal, vertical 46°. Bitrate: page's 24/7 recording calculations assume 8 Mbps max.",
+      "poe_w": 12.5,
+      "fov": 88,
+      "res_w": 3840,
+      "res_h": 2160,
+      "bitrate_mbps": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/omada-camera/omada-8mp-turret/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-s6500-24g4xf",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada S6500-24G4XF",
+      "notes": "Campus series. Listing card: \"Omada Campus 24-Port Gigabit Stackable L3 Managed Switch with 4× 10G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-s6500-24gp4xf",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada S6500-24GP4XF",
+      "notes": "Campus series. Listing card: \"Omada Campus 24-Port Gigabit Stackable L3 Managed PoE+ Switch with 4× 10G Slots\". Budget printed as \"Up to\".",
+      "poe_budget_w": 720,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-s6500-24mpp4y",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada S6500-24MPP4Y",
+      "notes": "Campus series. Listing card: \"Omada Campus 24-Port 2.5G Stackable L3 Managed PoE++ Switch with 4× 25G Slots\". Card prints no PoE budget.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-s6500-48g6xf",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada S6500-48G6XF",
+      "notes": "Campus series. Listing card: \"Omada Campus 48-Port Gigabit Stackable L3 Managed Switch with 6× 10G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-s6500-48gp6xf",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada S6500-48GP6XF",
+      "notes": "Campus series. Listing card: \"Omada Campus 48-Port Gigabit Stackable L3 Managed PoE+ Switch with 6× 10G Slots\". Budget printed as \"Up to\".",
+      "poe_budget_w": 1440,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-s6500-48mpp6y",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada S6500-48MPP6Y",
+      "notes": "Campus series. Listing card: \"Omada Campus 48-Port 2.5G Stackable L3 Managed PoE++ Switch with 6× 25G Slots\". Card prints no PoE budget.",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-s7500-24y4c",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada S7500-24Y4C",
+      "notes": "Campus series. Listing card: \"Omada Campus 24-Port 25G Stackable L3 Managed Aggregation/Core Switch with 4× 100G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-s7500-26xf6y",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada S7500-26XF6Y",
+      "notes": "Campus series. Listing card: \"Omada Campus 26-Port 10G SFP+ Stackable L3 Managed Aggregation Switch with 6× 25G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2008",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2008",
+      "notes": "Access series. Listing card: \"Omada Access 8-Port Gigabit Switch\".",
+      "ports": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
       "key": "tp-link-sg2008p",
       "type": "net_switch_poe",
       "manufacturer": "TP-Link",
@@ -32,6 +697,431 @@
       "ports": 8,
       "poe_budget_w": 62,
       "source_url": "https://www.omadanetworks.com/us/business-networking/omada-switch-access/sg2008p/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2016p",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2016P",
+      "notes": "Access series. Listing card: \"Omada Access 16-Port Gigabit Switch with 8-Port PoE+\".",
+      "ports": 16,
+      "poe_budget_w": 120,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2206mp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2206MP",
+      "notes": "Access series. Listing card: \"Omada Access 6-Port Gigabit Switch with 4-Port PoE+\".",
+      "ports": 6,
+      "poe_budget_w": 63,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2210mp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2210MP",
+      "notes": "Access series. Listing card: \"Omada Access 10-Port Gigabit Switch with 8-Port PoE+\".",
+      "ports": 10,
+      "poe_budget_w": 150,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2210p",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2210P",
+      "notes": "Access series. Listing card: \"Omada Access 10-Port Gigabit Switch with 8-Port PoE+\".",
+      "ports": 10,
+      "poe_budget_w": 61,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2210xmp-m2",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2210XMP-M2",
+      "notes": "Access Pro series. Listing card: \"Omada Access Pro 8-Port 2.5G and 2-Port 10GE SFP+ Switch with 8-Port PoE+\".",
+      "ports": 10,
+      "poe_budget_w": 160,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2218",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2218",
+      "notes": "Access series. Listing card: \"Omada Access 16-Port Gigabit Switch with 2 SFP Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2218p",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2218P",
+      "notes": "Access series. Listing card: \"Omada Access 18-Port Gigabit Switch with 16-Port PoE+\".",
+      "ports": 18,
+      "poe_budget_w": 150,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2428lp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2428LP",
+      "notes": "Access series. Listing card: \"Omada Access 28-Port Gigabit Switch with 16-Port PoE+\".",
+      "ports": 28,
+      "poe_budget_w": 150,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2428p",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2428P",
+      "notes": "Access series. Listing card: \"Omada Access 28-Port Gigabit Switch with 24-Port PoE+\".",
+      "ports": 28,
+      "poe_budget_w": 250,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg2452lp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG2452LP",
+      "notes": "Access series. Listing card: \"Omada Access 52-Port Gigabit Switch with 32-Port PoE+\".",
+      "ports": 52,
+      "poe_budget_w": 230,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3210",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3210",
+      "notes": "Access series. Listing card: \"Omada Access 8-Port Gigabit Switch with 2 SFP Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3210x-m2",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3210X-M2",
+      "notes": "Access Pro series. Listing card: \"Omada Access Pro 8-Port 2.5G Switch with 2× 10G SFP+ Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3210xhp-m2",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3210XHP-M2",
+      "notes": "Access Pro series. Listing card: \"Omada Access Pro 8-Port 2.5G and 2-Port 10GE SFP+ Switch with 8-Port PoE+\".",
+      "ports": 10,
+      "poe_budget_w": 240,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3218xp-m2",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3218XP-M2",
+      "notes": "Access Pro series. Listing card: \"Omada Access Pro 16-Port 2.5G and 2-Port 10GE SFP+ Switch with 4-Port PoE++ & 12-Port PoE+\".",
+      "ports": 18,
+      "poe_budget_w": 240,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3428",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3428",
+      "notes": "Access series. Listing card: \"Omada Access 24-Port Gigabit Switch with 4 SFP Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3428mp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3428MP",
+      "notes": "Access series. Listing card: \"Omada Access 28-Port Gigabit Switch with 24-Port PoE+\".",
+      "ports": 28,
+      "poe_budget_w": 384,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3428x",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3428X",
+      "notes": "Access Plus series. Listing card: \"Omada Access Plus 24-Port Gigabit Switch with 4× 10G SFP+ Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3428x-m2",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3428X-M2",
+      "notes": "Access Pro series. Listing card: \"Omada Access Pro 24-Port 2.5G Switch with 4 10GE SFP+ Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3428xf",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3428XF",
+      "notes": "Aggregation series. Listing card: \"Omada Aggregation 24-Port SFP Switch with 4 10GE SFP+ Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3428xmp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3428XMP",
+      "notes": "Access Plus series. Listing card: \"Omada Access Plus 24-Port Gigabit and 4-Port 10GE SFP+ Switch with 24-Port PoE+\".",
+      "ports": 28,
+      "poe_budget_w": 384,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3428xmpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3428XMPP",
+      "notes": "Access Plus series. Listing card: \"Omada Access Plus 24-Port Gigabit and 4-Port 10GE SFP+ Switch with 16-Port PoE+ & 8-Port PoE++\".",
+      "ports": 28,
+      "poe_budget_w": 500,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3428xpp-m2",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3428XPP-M2",
+      "notes": "Access Pro series. Listing card: \"Omada Access Pro 24-Port 2.5G and 4-Port 10GE SFP+ Switch with 24-Port PoE++\".",
+      "ports": 28,
+      "poe_budget_w": 770,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3452",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3452",
+      "notes": "Access series. Listing card: \"Omada Access 48-Port Gigabit Switch with 4 SFP Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3452p",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3452P",
+      "notes": "Access series. Listing card: \"Omada Access 52-Port Gigabit Switch with 48-Port PoE+\".",
+      "ports": 52,
+      "poe_budget_w": 384,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3452x",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3452X",
+      "notes": "Access Plus series. Listing card: \"Omada Access Plus 48-Port Gigabit Switch with 4× 10G SFP+ Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3452xmpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3452XMPP",
+      "notes": "Access Plus series. Listing card: \"Omada Access Plus 48-Port Gigabit and 4-Port 10GE SFP+ Switch with 40-Port PoE+ & 8-Port PoE++\".",
+      "ports": 52,
+      "poe_budget_w": 750,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg3452xp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG3452XP",
+      "notes": "Access Plus series. Listing card: \"Omada Access Plus 48-Port Gigabit and 4-Port 10GE SFP+ Switch with 48-Port PoE+\".",
+      "ports": 52,
+      "poe_budget_w": 500,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg5428x",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG5428X",
+      "notes": "Access Plus series. Listing card: \"Omada 24-Port Gigabit Stackable Lite L3 Managed Switch with 4× 10G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg5428xmpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG5428XMPP",
+      "notes": "Access Plus series. Listing card: \"Omada 24-Port Gigabit Stackable Lite L3 Managed PoE++ Switch with 4× 10G Slots\".",
+      "poe_budget_w": 500,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg5452x",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG5452X",
+      "notes": "Access Plus series. Listing card: \"Omada 48-Port Gigabit Stackable Lite L3 Managed Switch with 4× 10G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg5452xmpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG5452XMPP",
+      "notes": "Access Plus series. Listing card: \"Omada 48-Port Gigabit Stackable Lite L3 Managed PoE++ Switch with 4× 10G Slots\".",
+      "poe_budget_w": 770,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg6428x",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG6428X",
+      "notes": "Access Plus series. Listing card: \"Omada 24-Port Gigabit Stackable L3 Managed Switch with 4× 10G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg6428xhp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG6428XHP",
+      "notes": "Access Plus series. Listing card: \"Omada 24-Port Gigabit Stackable L3 Managed Switch with 4× 10G Slots\". Budget printed as \"Up to\".",
+      "poe_budget_w": 720,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg6654x",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG6654X",
+      "notes": "Access Plus series. Listing card: \"Omada 48-Port Gigabit Stackable L3 Managed Switch with 6× 10G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sg6654xhp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SG6654XHP",
+      "notes": "Access Plus series. Listing card: \"Omada 48-Port Gigabit Stackable L3 Managed PoE+ Switch with 6× 10G Slots\". Budget printed as \"Up to\".",
+      "poe_budget_w": 1440,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sx3008f",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SX3008F",
+      "notes": "Aggregation series. Listing card: \"Omada Aggregation 8-Port 10GE SFP+ Switch\".",
+      "ports": 8,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sx3016f",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SX3016F",
+      "notes": "Aggregation series. Listing card: \"Omada Aggregation 16-Port 10GE SFP+ Switch\".",
+      "ports": 16,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sx3032f",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SX3032F",
+      "notes": "Aggregation series. Listing card: \"Omada Aggregation 32-Port 10GE SFP+ Switch\".",
+      "ports": 32,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sx3206hpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SX3206HPP",
+      "notes": "Access Max series. Listing card: \"Omada 6-Port 10GE L2+ Managed Switch with 4-Port PoE++\".",
+      "ports": 6,
+      "poe_budget_w": 200,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sx3832",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SX3832",
+      "notes": "Access Max series. Listing card: \"Omada Access Max 24-Port 10GBASE-T Switch with 8× 10G SFP+ Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sx3832mpp",
+      "type": "net_switch_poe",
+      "manufacturer": "TP-Link",
+      "name": "Omada SX3832MPP",
+      "notes": "Access Max series. Listing card: \"Omada Access Max 32-Port 10GE Switch with 24-Port PoE++\".",
+      "ports": 32,
+      "poe_budget_w": 770,
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+      "verified_on": "2026-12-19"
+    },
+    {
+      "key": "tp-link-sx6632yf",
+      "type": "net_switch",
+      "manufacturer": "TP-Link",
+      "name": "Omada SX6632YF",
+      "notes": "Aggregation series. Listing card: \"Omada 26-Port 10G SFP+ Stackable L3 Managed Aggregation Switch with 6× 25G Slots\".",
+      "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
       "verified_on": "2026-12-19"
     },
     {

@@ -1,0 +1,14 @@
+{
+  "key": "tp-link-omada-8mp-turret",
+  "type": "cam_turret",
+  "manufacturer": "TP-Link",
+  "name": "Omada 8MP Turret PoE Security Camera",
+  "notes": "Max PoE 12.5W (802.3af/at). 4mm lens: FOV horizontal, vertical 46°. Bitrate: page's 24/7 recording calculations assume 8 Mbps max.",
+  "poe_w": 12.5,
+  "fov": 88,
+  "res_w": 3840,
+  "res_h": 2160,
+  "bitrate_mbps": 8,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-camera/omada-8mp-turret/",
+  "verified_on": "2026-12-19"
+}

@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-eap110-outdoor",
+  "type": "ap_outdoor",
+  "manufacturer": "TP-Link",
+  "name": "Omada EAP110-Outdoor",
+  "notes": "Outdoor; Wi-Fi 4 (N300), single-band 2.4 GHz, as shown on Omada's listing. Radio power and antenna gain not entered: enter from the datasheet.",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/omada-wifi-outdoor/",
+  "verified_on": "2026-12-19"
+}

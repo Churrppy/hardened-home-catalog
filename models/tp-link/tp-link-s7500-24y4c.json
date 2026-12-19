@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-s7500-24y4c",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada S7500-24Y4C",
+  "notes": "Campus series. Listing card: \"Omada Campus 24-Port 25G Stackable L3 Managed Aggregation/Core Switch with 4× 100G Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

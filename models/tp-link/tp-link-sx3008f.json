@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-sx3008f",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SX3008F",
+  "notes": "Aggregation series. Listing card: \"Omada Aggregation 8-Port 10GE SFP+ Switch\".",
+  "ports": 8,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

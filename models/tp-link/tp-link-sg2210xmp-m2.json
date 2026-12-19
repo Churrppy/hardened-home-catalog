@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sg2210xmp-m2",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG2210XMP-M2",
+  "notes": "Access Pro series. Listing card: \"Omada Access Pro 8-Port 2.5G and 2-Port 10GE SFP+ Switch with 8-Port PoE+\".",
+  "ports": 10,
+  "poe_budget_w": 160,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

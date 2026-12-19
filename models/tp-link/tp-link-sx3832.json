@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-sx3832",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SX3832",
+  "notes": "Access Max series. Listing card: \"Omada Access Max 24-Port 10GBASE-T Switch with 8× 10G SFP+ Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-sg3452x",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG3452X",
+  "notes": "Access Plus series. Listing card: \"Omada Access Plus 48-Port Gigabit Switch with 4× 10G SFP+ Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

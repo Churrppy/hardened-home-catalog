@@ -1,0 +1,10 @@
+{
+  "key": "tp-link-sg2008",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG2008",
+  "notes": "Access series. Listing card: \"Omada Access 8-Port Gigabit Switch\".",
+  "ports": 8,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

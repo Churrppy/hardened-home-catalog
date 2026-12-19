@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-sg2218",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG2218",
+  "notes": "Access series. Listing card: \"Omada Access 16-Port Gigabit Switch with 2 SFP Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

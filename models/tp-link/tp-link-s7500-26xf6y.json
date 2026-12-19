@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-s7500-26xf6y",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada S7500-26XF6Y",
+  "notes": "Campus series. Listing card: \"Omada Campus 26-Port 10G SFP+ Stackable L3 Managed Aggregation Switch with 6× 25G Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

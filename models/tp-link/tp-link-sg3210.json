@@ -1,0 +1,9 @@
+{
+  "key": "tp-link-sg3210",
+  "type": "net_switch",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG3210",
+  "notes": "Access series. Listing card: \"Omada Access 8-Port Gigabit Switch with 2 SFP Slots\".",
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

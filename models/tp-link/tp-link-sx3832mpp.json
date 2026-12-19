@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sx3832mpp",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SX3832MPP",
+  "notes": "Access Max series. Listing card: \"Omada Access Max 32-Port 10GE Switch with 24-Port PoE++\".",
+  "ports": 32,
+  "poe_budget_w": 770,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}

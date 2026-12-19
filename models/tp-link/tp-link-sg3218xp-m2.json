@@ -1,0 +1,11 @@
+{
+  "key": "tp-link-sg3218xp-m2",
+  "type": "net_switch_poe",
+  "manufacturer": "TP-Link",
+  "name": "Omada SG3218XP-M2",
+  "notes": "Access Pro series. Listing card: \"Omada Access Pro 16-Port 2.5G and 2-Port 10GE SFP+ Switch with 4-Port PoE++ & 12-Port PoE+\".",
+  "ports": 18,
+  "poe_budget_w": 240,
+  "source_url": "https://www.omadanetworks.com/us/business-networking/all-omada-switch/",
+  "verified_on": "2026-12-19"
+}
