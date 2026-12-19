@@ -41,9 +41,12 @@ The validator's ranges and device type keys mirror `blueprints/catalog_feed.py` 
 update `DEVICE_GROUPS` / `RANGES` in `tools/validate.py` to match. The two projects share no code
 on purpose.
 
-## Maintainer setup (once, on GitHub)
+## Maintainer notes
 
-- Protect `main`: require pull requests and the **catalog** check to pass.
-- The `publish` job regenerates `catalog.json` after each merge and pushes it with the workflow
-  token. If you require PRs with no exceptions on `main`, either allow GitHub Actions to bypass
-  that rule or switch the job to open a PR instead.
+- `main` has a ruleset that blocks deleting the branch and force-pushing. It deliberately does
+  **not** require pull requests: the `publish` job regenerates `catalog.json` after each merge and
+  pushes it with the workflow token, and on a personal-account repo GitHub does not let Actions
+  bypass a PR requirement. Outside contributors can't push here anyway; their PRs are validated by
+  CI and merged by a maintainer.
+- If the repo moves to an organization, or gains maintainers with write access, require PRs and the
+  **validate** check on `main` and let GitHub Actions bypass the rule (or have `publish` open a PR).
