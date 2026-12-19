@@ -1,0 +1,10 @@
+{
+  "key": "zooz-zst39-lr",
+  "type": "iot_generic",
+  "manufacturer": "Zooz",
+  "name": "ZST39 LR 800 Series Z-Wave Long Range USB Stick",
+  "notes": "USB stick on the 800 series chip with Z-Wave Long Range and S2 Security. Frequency/region not stated on the page.",
+  "protocol": "zwave",
+  "source_url": "https://www.getzooz.com/zooz-zst39-z-wave-long-range-usb-stick/",
+  "verified_on": "2026-12-19"
+}

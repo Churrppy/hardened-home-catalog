@@ -1,0 +1,10 @@
+{
+  "key": "schlage-be469zpcenfff",
+  "type": "sm_lock",
+  "manufacturer": "Schlage",
+  "name": "Connect Smart Deadbolt, Z-Wave Plus, Century trim (BE469)",
+  "notes": "S2 Security, Z-Wave Plus; needs a separate Z-Wave hub. 4 AA batteries. Camelot trim is BE469ZPCAMFFF. Page prints no standalone model number.",
+  "protocol": "zwave",
+  "source_url": "https://www.schlage.com/en/home/products/BE469ZPCENFFF.html",
+  "verified_on": "2026-12-19"
+}

@@ -1,0 +1,10 @@
+{
+  "key": "sonoff-snzb-03p",
+  "type": "sm_motion",
+  "manufacturer": "SONOFF",
+  "name": "Zigbee Motion Sensor (SNZB-03P)",
+  "notes": "Zigbee 3.0. CR2477 battery, over 3 years per the page. Page lists compatible hubs/dongles, including Home Assistant with a ZBDongle.",
+  "protocol": "zigbee",
+  "source_url": "https://help.sonoff.tech/docs/snzb-03p",
+  "verified_on": "2026-12-19"
+}

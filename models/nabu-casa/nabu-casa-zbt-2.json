@@ -1,0 +1,10 @@
+{
+  "key": "nabu-casa-zbt-2",
+  "type": "iot_generic",
+  "manufacturer": "Nabu Casa",
+  "name": "Home Assistant Connect ZBT-2",
+  "notes": "USB radio adapter. Zigbee 3.0 or Thread, not both at once (Silicon Labs MG24). USB-C, 5 V DC. Replaces the discontinued ZBT-1.",
+  "protocol": "zigbee",
+  "source_url": "https://www.home-assistant.io/connect/zbt-2/",
+  "verified_on": "2026-12-19"
+}

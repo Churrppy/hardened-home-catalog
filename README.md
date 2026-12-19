@@ -38,7 +38,7 @@ models; the build enforces the same limits. Fields the designer does not use (`s
 
 The validator's ranges and device type keys mirror `blueprints/catalog_feed.py` and
 `blueprints/catalog.py` in the designer app. If the designer adds a device type or changes a limit,
-update `DEVICE_GROUPS` / `RANGES` in `tools/validate.py` to match. The two projects share no code
+update `DEVICE_GROUPS` / `RANGES` / `PROTOCOLS` in `tools/validate.py` to match. The two projects share no code
 on purpose.
 
 ## Maintainer notes

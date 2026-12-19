@@ -1,0 +1,10 @@
+{
+  "key": "sonoff-snzb-05p",
+  "type": "sm_leak",
+  "manufacturer": "SONOFF",
+  "name": "Zigbee Water Leak Sensor (SNZB-05P)",
+  "notes": "Zigbee 3.0. CR2477 battery (not included), 5 years at 50 triggers/day per the page. Home Assistant needs a Zigbee dongle such as ZBDongle-E.",
+  "protocol": "zigbee",
+  "source_url": "https://help.sonoff.tech/docs/snzb-05p",
+  "verified_on": "2026-12-19"
+}

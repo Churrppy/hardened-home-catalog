@@ -1,0 +1,10 @@
+{
+  "key": "aqara-dw-s03d",
+  "type": "sm_contact",
+  "manufacturer": "Aqara",
+  "name": "Door and Window Sensor T1 (DW-S03D)",
+  "notes": "Zigbee 3.0. CR1632 battery. The spec page states no hub requirement.",
+  "protocol": "zigbee",
+  "source_url": "https://www.aqara.com/en/product/door-and-window-sensor-t1/door-and-window-sensor-t1-specs/",
+  "verified_on": "2026-12-19"
+}

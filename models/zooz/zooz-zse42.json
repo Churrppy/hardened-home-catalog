@@ -1,0 +1,10 @@
+{
+  "key": "zooz-zse42",
+  "type": "sm_leak",
+  "manufacturer": "Zooz",
+  "name": "ZSE42 Water Leak XS Sensor",
+  "notes": "Z-Wave with Long Range (up to 1300 ft with an LR-capable hub). One CR2032 battery. Frequency variant not stated on the page.",
+  "protocol": "zwave",
+  "source_url": "https://www.getzooz.com/zooz-zse42-water-leak-xs-sensor/",
+  "verified_on": "2026-12-19"
+}

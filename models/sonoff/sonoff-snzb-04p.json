@@ -1,0 +1,10 @@
+{
+  "key": "sonoff-snzb-04p",
+  "type": "sm_contact",
+  "manufacturer": "SONOFF",
+  "name": "Zigbee Door/Window Sensor (SNZB-04P)",
+  "notes": "Zigbee 3.0. CR2477 battery, over 5 years per the page. Page lists compatible hubs/dongles, including ZBDongle-E.",
+  "protocol": "zigbee",
+  "source_url": "https://help.sonoff.tech/docs/snzb-04p",
+  "verified_on": "2026-12-19"
+}

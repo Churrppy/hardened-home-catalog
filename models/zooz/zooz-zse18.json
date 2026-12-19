@@ -1,0 +1,10 @@
+{
+  "key": "zooz-zse18",
+  "type": "sm_motion",
+  "manufacturer": "Zooz",
+  "name": "ZSE18 S2 Motion Sensor",
+  "notes": "Z-Wave Long Range on the 800 series chip (needs an LR-capable hub). One CR123A battery, up to a year, or micro-USB power. Frequency variant not stated.",
+  "protocol": "zwave",
+  "source_url": "https://www.getzooz.com/zooz-zse18-s2-motion-sensor/",
+  "verified_on": "2026-12-19"
+}

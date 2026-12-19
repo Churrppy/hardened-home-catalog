@@ -1,0 +1,10 @@
+{
+  "key": "dresden-elektronik-conbee-iii",
+  "type": "iot_generic",
+  "manufacturer": "dresden elektronik",
+  "name": "ConBee III",
+  "notes": "USB dongle on the EFR32MG21. Ships with Zigbee 3.0 and Green Power firmware; an OpenThread Border Router firmware is offered as an alternative.",
+  "protocol": "zigbee",
+  "source_url": "https://phoscon.de/conbee3",
+  "verified_on": "2026-12-19"
+}

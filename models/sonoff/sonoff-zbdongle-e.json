@@ -1,0 +1,10 @@
+{
+  "key": "sonoff-zbdongle-e",
+  "type": "iot_generic",
+  "manufacturer": "SONOFF",
+  "name": "Zigbee 3.0 USB Dongle Plus (ZBDongle-E)",
+  "notes": "USB dongle based on the EFR32MG21. Zigbee 3.0 per the spec table and Home Assistant's adapter list. Page was truncated when read.",
+  "protocol": "zigbee",
+  "source_url": "https://itead.cc/product/zigbee-3-0-usb-dongle/",
+  "verified_on": "2026-12-19"
+}

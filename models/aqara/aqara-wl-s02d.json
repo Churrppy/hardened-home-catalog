@@ -1,0 +1,10 @@
+{
+  "key": "aqara-wl-s02d",
+  "type": "sm_leak",
+  "manufacturer": "Aqara",
+  "name": "Water Leak Sensor T1 (WL-S02D)",
+  "notes": "Zigbee 3.0. CR2032 battery. The spec page states no hub requirement.",
+  "protocol": "zigbee",
+  "source_url": "https://www.aqara.com/en/product/water-leak-sensor-t1/water-leak-sensor-t1-specs/",
+  "verified_on": "2026-12-19"
+}

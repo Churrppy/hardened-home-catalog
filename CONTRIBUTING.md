@@ -25,7 +25,7 @@ One product = one small JSON file at `models/<manufacturer-slug>/<key>.json`.
 ## Fields
 
 Always: `key`, `type`, `manufacturer`, `name`, `source_url`, `verified_on`. Optional everywhere:
-`notes`, `poe_w`. Then, by `type`:
+`notes`, `poe_w`, `protocol`. Then, by `type`:
 
 | Type | Extra fields |
 |---|---|
@@ -34,6 +34,11 @@ Always: `key`, `type`, `manufacturer`, `name`, `source_url`, `verified_on`. Opti
 | `net_switch`, `net_switch_poe` | `ports` (1–512), `poe_budget_w` (0–10000) |
 | `net_nvr` | `storage_tb` (0–10000) |
 | any other type | none |
+
+`protocol` is the radio the device uses to reach its hub: `zigbee`, `zwave`, `thread`, `matter`,
+`wifi` or `bluetooth`. Set it for wireless devices and hub adapters when the manufacturer's page
+states the protocol. Put details the field can't carry (Z-Wave series or Long Range, Zigbee 3.0,
+the region the model is sold for) in `notes`; Z-Wave radios are region-specific, so say which.
 
 Units: `ports` is the total physical port count as the product page counts it (RJ45 plus SFP; a
 combo RJ45/SFP slot counts once). If the page's own figures don't agree on a total, leave `ports`

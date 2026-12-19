@@ -64,6 +64,13 @@ class EntryTests(unittest.TestCase):
         self.assertTrue(validate_entry(entry(notes="x" * 201)))
         self.assertTrue(validate_entry(entry(name=" padded ")))
 
+    def test_protocol(self):
+        for ok in ("zigbee", "zwave", "thread", "matter", "wifi", "bluetooth"):
+            self.assertEqual(validate_entry(entry(type="sm_lock", protocol=ok)), [], ok)
+        self.assertEqual(validate_entry(entry(type="cam_dome", protocol="wifi")), [])  # any type may carry one
+        for bad in ("Zigbee", "z-wave", "", 5, ["zigbee"]):
+            self.assertTrue(validate_entry(entry(protocol=bad)), repr(bad))
+
     def test_not_an_object(self):
         self.assertTrue(validate_entry([]))
 

@@ -1,0 +1,10 @@
+{
+  "key": "homeseer-smartstick-g8",
+  "type": "iot_generic",
+  "manufacturer": "HomeSeer",
+  "name": "SmartStick G8",
+  "notes": "USB 2.0 Z-Wave interface, 800 series, standard and Long Range. Page says it supports global Z-Wave frequencies.",
+  "protocol": "zwave",
+  "source_url": "https://homeseer.com/hs-products/hubs-interfaces/smartstick-g8/",
+  "verified_on": "2026-12-19"
+}

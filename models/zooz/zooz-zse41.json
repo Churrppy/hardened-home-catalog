@@ -1,0 +1,10 @@
+{
+  "key": "zooz-zse41",
+  "type": "sm_contact",
+  "manufacturer": "Zooz",
+  "name": "ZSE41 Open | Close XS Sensor",
+  "notes": "Z-Wave with Long Range (needs an LR-capable hub) and S2 Security. CR2032 battery. Page doesn't say which frequency variant it shows.",
+  "protocol": "zwave",
+  "source_url": "https://www.getzooz.com/zooz-zse41-open-close-xs-sensor/",
+  "verified_on": "2026-12-19"
+}

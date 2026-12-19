@@ -36,9 +36,12 @@ DEVICE_GROUPS = {
     "sm_light": None, "sm_garage": None, "sm_siren": None, "sm_keypad": None,
 }
 WIFI_BANDS = ("2.4", "5", "6")
+# Radio protocols the designer accepts in a feed's "protocol" field. Keep in step with PROTOCOLS in
+# blueprint-app/blueprints/catalog.py.
+PROTOCOLS = ("zigbee", "zwave", "thread", "matter", "wifi", "bluetooth")
 
 REQUIRED = ("key", "type", "manufacturer", "name", "source_url", "verified_on")
-COMMON = {"key", "type", "manufacturer", "name", "notes", "poe_w", "source_url", "verified_on"}
+COMMON = {"key", "type", "manufacturer", "name", "notes", "poe_w", "protocol", "source_url", "verified_on"}
 GROUP_FIELDS = {
     "camera": {"fov", "range_m", "res_w", "res_h", "bitrate_mbps"},
     "ap": {"radios"},
@@ -101,6 +104,10 @@ def validate_entry(raw) -> list[str]:
             problems.append(f"{f} has leading/trailing whitespace or a NUL character")
         elif len(v) > limit:
             problems.append(f"{f} is longer than {limit} characters")
+
+    protocol = raw.get("protocol")
+    if protocol is not None and not (isinstance(protocol, str) and protocol in PROTOCOLS):
+        problems.append(f"protocol must be one of: {', '.join(PROTOCOLS)}")
 
     key = raw.get("key")
     if isinstance(key, str) and key and not KEY_RE.match(key):

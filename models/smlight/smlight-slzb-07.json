@@ -1,0 +1,10 @@
+{
+  "key": "smlight-slzb-07",
+  "type": "iot_generic",
+  "manufacturer": "SMLIGHT",
+  "name": "SLZB-07 Zigbee USB adapter",
+  "notes": "USB adapter on the EFR32MG21. Zigbee 3.0; page says Thread/Matter ready with multiPAN firmware.",
+  "protocol": "zigbee",
+  "source_url": "https://smlight.tech/product/slzb-07/",
+  "verified_on": "2026-12-19"
+}

@@ -1,0 +1,10 @@
+{
+  "key": "nabu-casa-zwa-2",
+  "type": "iot_generic",
+  "manufacturer": "Nabu Casa",
+  "name": "Home Assistant Connect ZWA-2",
+  "notes": "USB radio adapter. Z-Wave 800 series, standard and Long Range (Silicon Labs ZG23). USB-C, 5 V DC. Antenna range stated as 860-930 MHz.",
+  "protocol": "zwave",
+  "source_url": "https://www.home-assistant.io/connect/zwa-2/",
+  "verified_on": "2026-12-19"
+}

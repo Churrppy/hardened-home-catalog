@@ -1,0 +1,10 @@
+{
+  "key": "zooz-zse50",
+  "type": "sm_siren",
+  "manufacturer": "Zooz",
+  "name": "ZSE50 Siren & Chime (800LR)",
+  "notes": "Z-Wave Long Range, 800 chip; needs a Z-Wave hub. Plug-in 100-120 V; backup battery 24 h per specs, ~12 h per FAQ. Sold in US/CA/MX frequency.",
+  "protocol": "zwave",
+  "source_url": "https://www.getzooz.com/zse50-siren-chime/",
+  "verified_on": "2026-12-19"
+}
