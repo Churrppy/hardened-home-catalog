@@ -1,0 +1,9 @@
+{
+  "key": "ubiquiti-ucg-max",
+  "type": "net_gateway",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Cloud Gateway Max",
+  "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/ucg-max",
+  "verified_on": "2026-12-20",
+  "notes": "Ports: 5 x 2.5 GbE RJ45."
+}

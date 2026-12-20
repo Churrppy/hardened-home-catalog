@@ -1,0 +1,9 @@
+{
+  "key": "ubiquiti-udm-se",
+  "type": "net_gateway",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Dream Machine Special Edition",
+  "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-se",
+  "verified_on": "2026-12-20",
+  "notes": "Ports: 8 x 1 GbE RJ45, 1 x 2.5 GbE RJ45, 2 x 10G SFP+."
+}

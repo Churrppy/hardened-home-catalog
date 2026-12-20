@@ -1,0 +1,24 @@
+{
+  "key": "zyxel-nwa220ax-6e",
+  "type": "ap_ceiling",
+  "manufacturer": "Zyxel",
+  "name": "NWA220AX-6E",
+  "notes": "Mount type not stated; entered as ceiling. TX = US typical conducted output power; gain = peak gain, per datasheet. Dual-radio: 5 and 6 GHz are alternatives per datasheet.",
+  "poe_w": 21,
+  "radios": {
+    "2.4": {
+      "tx": 24,
+      "gain": 3
+    },
+    "5": {
+      "tx": 25,
+      "gain": 5
+    },
+    "6": {
+      "tx": 24,
+      "gain": 6
+    }
+  },
+  "source_url": "https://download.zyxel.com/NWA220AX-6E/datasheet/NWA220AX-6E_1.pdf",
+  "verified_on": "2026-12-20"
+}

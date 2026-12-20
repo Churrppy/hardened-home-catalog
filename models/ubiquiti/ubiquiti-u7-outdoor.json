@@ -1,0 +1,20 @@
+{
+  "key": "ubiquiti-u7-outdoor",
+  "type": "ap_outdoor",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi U7 Outdoor",
+  "source_url": "https://techspecs.ui.com/unifi/wifi/u7-outdoor",
+  "verified_on": "2026-12-20",
+  "poe_w": 19,
+  "radios": {
+    "2.4": {
+      "tx": 23,
+      "gain": 8
+    },
+    "5": {
+      "tx": 26,
+      "gain": 12.5
+    }
+  },
+  "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+}

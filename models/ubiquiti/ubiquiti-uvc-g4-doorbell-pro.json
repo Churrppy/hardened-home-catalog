@@ -1,0 +1,11 @@
+{
+  "key": "ubiquiti-uvc-g4-doorbell-pro",
+  "type": "cam_doorbell",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi G4 Doorbell Pro",
+  "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g4-doorbell-pro",
+  "verified_on": "2026-12-20",
+  "res_w": 1600,
+  "res_h": 1200,
+  "notes": "Power draw on the page depends on conditions or power method; poe_w left unset. Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+}

@@ -1,0 +1,9 @@
+{
+  "key": "ubiquiti-udm-pro",
+  "type": "net_gateway",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Dream Machine Pro",
+  "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro",
+  "verified_on": "2026-12-20",
+  "notes": "Ports: 9 x 1 GbE RJ45, 2 x 10G SFP+."
+}

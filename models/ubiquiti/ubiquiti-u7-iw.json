@@ -1,0 +1,19 @@
+{
+  "key": "ubiquiti-u7-iw",
+  "type": "ap_wall",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi U7 In-Wall",
+  "source_url": "https://techspecs.ui.com/unifi/wifi/u7-iw",
+  "verified_on": "2026-12-20",
+  "radios": {
+    "2.4": {
+      "tx": 23,
+      "gain": 4
+    },
+    "5": {
+      "tx": 24,
+      "gain": 8
+    }
+  },
+  "notes": "Power draw on the page depends on conditions or power method; poe_w left unset. Radios: max TX power and antenna gain per band as listed on the page."
+}

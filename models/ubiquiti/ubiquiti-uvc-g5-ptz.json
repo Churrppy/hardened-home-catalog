@@ -1,0 +1,12 @@
+{
+  "key": "ubiquiti-uvc-g5-ptz",
+  "type": "cam_ptz",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi G5 PTZ",
+  "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-ptz",
+  "verified_on": "2026-12-20",
+  "poe_w": 14,
+  "res_w": 2688,
+  "res_h": 1512,
+  "notes": "Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+}

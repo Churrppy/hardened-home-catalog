@@ -1,0 +1,11 @@
+{
+  "key": "netgear-gs308ep",
+  "type": "net_switch_poe",
+  "manufacturer": "Netgear",
+  "name": "GS308EP",
+  "notes": "Easy Smart Essentials PoE+; 8 PoE+ ports. Budget is the page's \"up to\" figure.",
+  "ports": 8,
+  "poe_budget_w": 62,
+  "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs308ep/",
+  "verified_on": "2026-12-20"
+}

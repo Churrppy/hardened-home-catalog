@@ -1,0 +1,10 @@
+{
+  "key": "ubiquiti-usw-pro-max-16",
+  "type": "net_switch",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Pro Max 16",
+  "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-16",
+  "verified_on": "2026-12-20",
+  "ports": 18,
+  "notes": "Port count: 12 1 GbE RJ45, 4 2.5 GbE RJ45, 2 10G SFP+."
+}

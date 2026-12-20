@@ -1,0 +1,11 @@
+{
+  "key": "netgear-gs348tpv2",
+  "type": "net_switch_poe",
+  "manufacturer": "Netgear",
+  "name": "GS348TPv2",
+  "notes": "Smart Managed Essentials; 48 PoE+ ports + 4 dedicated SFP. Budget as printed.",
+  "ports": 52,
+  "poe_budget_w": 380,
+  "source_url": "https://www.netgear.com/business/wired/switches/smart/gs348tpv2/",
+  "verified_on": "2026-12-20"
+}

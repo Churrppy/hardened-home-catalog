@@ -1,0 +1,11 @@
+{
+  "key": "ubiquiti-usw-pro-max-24-poe",
+  "type": "net_switch_poe",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Pro Max 24 PoE",
+  "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-24-poe",
+  "verified_on": "2026-12-20",
+  "ports": 26,
+  "poe_budget_w": 400,
+  "notes": "Port count: 16 1 GbE RJ45, 8 2.5 GbE RJ45, 2 10G SFP+."
+}

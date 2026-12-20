@@ -1,0 +1,20 @@
+{
+  "key": "ubiquiti-u7-lite",
+  "type": "ap_ceiling",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi U7 Lite",
+  "source_url": "https://techspecs.ui.com/unifi/wifi/u7-lite",
+  "verified_on": "2026-12-20",
+  "poe_w": 13,
+  "radios": {
+    "2.4": {
+      "tx": 23,
+      "gain": 4
+    },
+    "5": {
+      "tx": 24,
+      "gain": 5
+    }
+  },
+  "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+}

@@ -1,0 +1,20 @@
+{
+  "key": "zyxel-nwa210ax",
+  "type": "ap_ceiling",
+  "manufacturer": "Zyxel",
+  "name": "NWA210AX",
+  "notes": "Mount type not stated; entered as ceiling. TX = US typical conducted output power; gain = peak gain, per datasheet.",
+  "poe_w": 19,
+  "radios": {
+    "2.4": {
+      "tx": 23,
+      "gain": 5
+    },
+    "5": {
+      "tx": 25,
+      "gain": 6
+    }
+  },
+  "source_url": "https://download.zyxel.com/NWA210AX/datasheet/NWA210AX_1.pdf",
+  "verified_on": "2026-12-20"
+}

@@ -1,0 +1,13 @@
+{
+  "key": "ubiquiti-uvc-g5-dome-ultra",
+  "type": "cam_dome",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi G5 Dome Ultra",
+  "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-dome-ultra",
+  "verified_on": "2026-12-20",
+  "poe_w": 4.2,
+  "fov": 102.4,
+  "res_w": 2688,
+  "res_h": 1512,
+  "notes": "Recording bitrate not published; left unset."
+}

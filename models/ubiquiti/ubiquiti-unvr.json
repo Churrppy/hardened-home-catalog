@@ -1,0 +1,9 @@
+{
+  "key": "ubiquiti-unvr",
+  "type": "net_nvr",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Network Video Recorder",
+  "source_url": "https://techspecs.ui.com/unifi/physical-security/unvr",
+  "verified_on": "2026-12-20",
+  "notes": "Page lists (4) 2.5/3.5\" drive bays. Storage capacity not stated as a total; left unset."
+}

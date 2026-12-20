@@ -1,0 +1,9 @@
+{
+  "key": "ubiquiti-ucg-fiber",
+  "type": "net_gateway",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Cloud Gateway Fiber",
+  "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/ucg-fiber",
+  "verified_on": "2026-12-20",
+  "notes": "Ports: 4 x 2.5 GbE RJ45, 1 x 10 GbE RJ45, 2 x 10G SFP+."
+}

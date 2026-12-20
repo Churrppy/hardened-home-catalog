@@ -1,0 +1,24 @@
+{
+  "key": "ubiquiti-u7-pro",
+  "type": "ap_ceiling",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi U7 Pro",
+  "source_url": "https://techspecs.ui.com/unifi/wifi/u7-pro",
+  "verified_on": "2026-12-20",
+  "poe_w": 21,
+  "radios": {
+    "2.4": {
+      "tx": 23,
+      "gain": 4
+    },
+    "5": {
+      "tx": 26,
+      "gain": 6
+    },
+    "6": {
+      "tx": 23,
+      "gain": 5.8
+    }
+  },
+  "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+}

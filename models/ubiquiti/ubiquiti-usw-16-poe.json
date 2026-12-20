@@ -1,0 +1,11 @@
+{
+  "key": "ubiquiti-usw-16-poe",
+  "type": "net_switch_poe",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Standard 16 PoE",
+  "source_url": "https://techspecs.ui.com/unifi/switching/usw-16-poe",
+  "verified_on": "2026-12-20",
+  "ports": 18,
+  "poe_budget_w": 42,
+  "notes": "Port count: 16 1 GbE RJ45, 2 1G SFP."
+}

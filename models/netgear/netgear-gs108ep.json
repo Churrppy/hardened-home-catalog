@@ -1,0 +1,10 @@
+{
+  "key": "netgear-gs108ep",
+  "type": "net_switch_poe",
+  "manufacturer": "Netgear",
+  "name": "GS108EP",
+  "notes": "Easy Smart PoE+; 8 PoE+ ports. Page prints PoE budget as both 63W and 62W, so budget left unset.",
+  "ports": 8,
+  "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs108ep/",
+  "verified_on": "2026-12-20"
+}

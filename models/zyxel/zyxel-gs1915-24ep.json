@@ -1,0 +1,10 @@
+{
+  "key": "zyxel-gs1915-24ep",
+  "type": "net_switch_poe",
+  "manufacturer": "Zyxel",
+  "name": "GS1915-24EP",
+  "notes": "24-port GbE Smart Managed, PoE+ (802.3at). Budget per product page and user guide. Total port count incl. any SFP not confirmed, so ports left unset.",
+  "poe_budget_w": 130,
+  "source_url": "https://www.zyxel.com/global/en/products/switch/8-24-port-gbe-smart-managed-switch-gs1915-series/specifications",
+  "verified_on": "2026-12-20"
+}

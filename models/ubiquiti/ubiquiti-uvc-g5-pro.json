@@ -1,0 +1,11 @@
+{
+  "key": "ubiquiti-uvc-g5-pro",
+  "type": "cam_bullet",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi G5 Pro",
+  "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-pro",
+  "verified_on": "2026-12-20",
+  "res_w": 3840,
+  "res_h": 2160,
+  "notes": "Power draw on the page depends on conditions or power method; poe_w left unset. Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+}

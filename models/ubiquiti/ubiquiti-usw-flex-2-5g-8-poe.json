@@ -1,0 +1,10 @@
+{
+  "key": "ubiquiti-usw-flex-2-5g-8-poe",
+  "type": "net_switch_poe",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Flex 2.5G PoE",
+  "source_url": "https://techspecs.ui.com/unifi/switching/usw-flex-2-5g-8-poe",
+  "verified_on": "2026-12-20",
+  "ports": 10,
+  "notes": "PoE availability varies by power input on the page; budget left unset. Port count: 8 2.5 GbE RJ45, 1 10 GbE RJ45, 1 10G SFP+."
+}

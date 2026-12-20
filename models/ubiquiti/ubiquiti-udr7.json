@@ -1,0 +1,9 @@
+{
+  "key": "ubiquiti-udr7",
+  "type": "net_gateway",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Dream Router 7",
+  "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udr7",
+  "verified_on": "2026-12-20",
+  "notes": "Ports: 4 (1 PoE) x 2.5 GbE RJ45, 1 x 10G SFP+."
+}

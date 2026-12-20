@@ -1,0 +1,11 @@
+{
+  "key": "zyxel-gs1915-8ep",
+  "type": "net_switch_poe",
+  "manufacturer": "Zyxel",
+  "name": "GS1915-8EP",
+  "notes": "8-port GbE Smart Managed; all 8 ports 802.3at PoE+. Budget per datasheet. Max power consumption 72 W.",
+  "ports": 8,
+  "poe_budget_w": 60,
+  "source_url": "https://download.zyxel.com/GS1915-8/datasheet/GS1915-8_1.pdf",
+  "verified_on": "2026-12-20"
+}

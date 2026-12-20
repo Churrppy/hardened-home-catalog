@@ -1,0 +1,11 @@
+{
+  "key": "netgear-gs310tpv2",
+  "type": "net_switch_poe",
+  "manufacturer": "Netgear",
+  "name": "GS310TPv2",
+  "notes": "Smart Managed Essentials; 8 PoE+ ports + 2 dedicated SFP. Budget as printed.",
+  "ports": 10,
+  "poe_budget_w": 55,
+  "source_url": "https://www.netgear.com/business/wired/switches/smart/gs310tpv2/",
+  "verified_on": "2026-12-20"
+}

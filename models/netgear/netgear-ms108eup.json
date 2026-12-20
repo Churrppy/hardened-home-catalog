@@ -1,0 +1,11 @@
+{
+  "key": "netgear-ms108eup",
+  "type": "net_switch_poe",
+  "manufacturer": "Netgear",
+  "name": "MS108EUP",
+  "notes": "Multi-gig (1G/2.5G) Easy Smart; 4 PoE+ and 4 PoE++ ports. Budget is the page's \"up to\" figure (Ultra60 PoE++).",
+  "ports": 8,
+  "poe_budget_w": 230,
+  "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/ms108eup/",
+  "verified_on": "2026-12-20"
+}

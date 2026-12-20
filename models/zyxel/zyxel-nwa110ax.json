@@ -1,0 +1,20 @@
+{
+  "key": "zyxel-nwa110ax",
+  "type": "ap_ceiling",
+  "manufacturer": "Zyxel",
+  "name": "NWA110AX",
+  "notes": "Mount type not stated; entered as ceiling. TX = US typical conducted output power; gain = peak gain, per datasheet.",
+  "poe_w": 17,
+  "radios": {
+    "2.4": {
+      "tx": 23,
+      "gain": 5
+    },
+    "5": {
+      "tx": 23,
+      "gain": 6
+    }
+  },
+  "source_url": "https://download.zyxel.com/NWA110AX/datasheet/NWA110AX_1.pdf",
+  "verified_on": "2026-12-20"
+}

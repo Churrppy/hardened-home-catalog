@@ -1,0 +1,11 @@
+{
+  "key": "netgear-gs105epp",
+  "type": "net_switch_poe",
+  "manufacturer": "Netgear",
+  "name": "GS105EPP",
+  "notes": "Easy Smart high-power PoE+ switch; 4 PoE+ ports. Budget is the page's \"up to\" figure.",
+  "ports": 5,
+  "poe_budget_w": 120,
+  "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs105epp/",
+  "verified_on": "2026-12-20"
+}

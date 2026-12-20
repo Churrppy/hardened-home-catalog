@@ -1,0 +1,12 @@
+{
+  "key": "ubiquiti-uvc-g6-pro-turret",
+  "type": "cam_turret",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi G6 Pro Turret",
+  "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g6-pro-turret",
+  "verified_on": "2026-12-20",
+  "poe_w": 15,
+  "res_w": 3840,
+  "res_h": 2160,
+  "notes": "Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+}

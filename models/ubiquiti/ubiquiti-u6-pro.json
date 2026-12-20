@@ -1,0 +1,20 @@
+{
+  "key": "ubiquiti-u6-pro",
+  "type": "ap_ceiling",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi U6 Pro",
+  "source_url": "https://techspecs.ui.com/unifi/wifi/u6-pro",
+  "verified_on": "2026-12-20",
+  "poe_w": 13,
+  "radios": {
+    "2.4": {
+      "tx": 22,
+      "gain": 4
+    },
+    "5": {
+      "tx": 26,
+      "gain": 6
+    }
+  },
+  "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+}

@@ -1,0 +1,11 @@
+{
+  "key": "netgear-gs324tpv2",
+  "type": "net_switch_poe",
+  "manufacturer": "Netgear",
+  "name": "GS324TPv2",
+  "notes": "Smart Managed Essentials; 24 PoE+ ports + 2 dedicated SFP. Budget as printed.",
+  "ports": 26,
+  "poe_budget_w": 190,
+  "source_url": "https://www.netgear.com/business/wired/switches/smart/gs324tpv2/",
+  "verified_on": "2026-12-20"
+}

@@ -1,0 +1,13 @@
+{
+  "key": "ubiquiti-uvc-g6-bullet",
+  "type": "cam_bullet",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi G6 Bullet",
+  "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g6-bullet",
+  "verified_on": "2026-12-20",
+  "poe_w": 9.9,
+  "fov": 109.9,
+  "res_w": 3840,
+  "res_h": 2160,
+  "notes": "Recording bitrate not published; left unset."
+}

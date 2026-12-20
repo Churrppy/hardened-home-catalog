@@ -1,0 +1,11 @@
+{
+  "key": "ubiquiti-usw-lite-16-poe",
+  "type": "net_switch_poe",
+  "manufacturer": "Ubiquiti",
+  "name": "UniFi Lite 16 PoE",
+  "source_url": "https://techspecs.ui.com/unifi/switching/usw-lite-16-poe",
+  "verified_on": "2026-12-20",
+  "ports": 16,
+  "poe_budget_w": 45,
+  "notes": "Port count: 16 1 GbE RJ45."
+}

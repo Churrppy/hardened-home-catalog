@@ -1,0 +1,9 @@
+{
+  "key": "netgear-gs316epp",
+  "type": "net_switch_poe",
+  "manufacturer": "Netgear",
+  "name": "GS316EPP",
+  "notes": "Easy Smart Essentials PoE+; 15 PoE+ ports + 1 SFP. Page prints PoE budget as both 231W and 180W, and its port lines disagree; both left unset.",
+  "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs316epp/",
+  "verified_on": "2026-12-20"
+}

@@ -1,0 +1,10 @@
+{
+  "key": "zyxel-gs1915-8",
+  "type": "net_switch",
+  "manufacturer": "Zyxel",
+  "name": "GS1915-8",
+  "notes": "8-port GbE Smart Managed, no PoE. Port count from datasheet: 8 x GbE RJ-45.",
+  "ports": 8,
+  "source_url": "https://download.zyxel.com/GS1915-8/datasheet/GS1915-8_1.pdf",
+  "verified_on": "2026-12-20"
+}
