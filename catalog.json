@@ -62,6 +62,153 @@
       "verified_on": "2026-12-19"
     },
     {
+      "key": "netgear-gs105ep",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS105EP",
+      "notes": "Easy Smart PoE+ switch; 4 PoE+ ports. Budget is the page's \"up to\" figure.",
+      "ports": 5,
+      "poe_budget_w": 63,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs105ep/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs105epp",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS105EPP",
+      "notes": "Easy Smart high-power PoE+ switch; 4 PoE+ ports. Budget is the page's \"up to\" figure.",
+      "ports": 5,
+      "poe_budget_w": 120,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs105epp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs108ep",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS108EP",
+      "notes": "Easy Smart PoE+; 8 PoE+ ports. Page prints PoE budget as both 63W and 62W, so budget left unset.",
+      "ports": 8,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs108ep/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs108epp",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS108EPP",
+      "notes": "Easy Smart high-power PoE+; 8 PoE+ ports. Page prints PoE budget as both 120W and 123W, so budget left unset.",
+      "ports": 8,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs108epp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs116ep",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS116EP",
+      "notes": "Easy Smart PoE+; 15 PoE+ ports + 1 SFP. Page lists 16 RJ45 plus 1 SFP but calls it 16-port, so ports left unset.",
+      "poe_budget_w": 180,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs116ep/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs116epp",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS116EPP",
+      "notes": "Easy Smart PoE+; 15 PoE+ ports + 1 SFP. Page lists 16 RJ45 plus 1 SFP but calls it 16-port, so ports left unset.",
+      "poe_budget_w": 231,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs116epp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs308ep",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS308EP",
+      "notes": "Easy Smart Essentials PoE+; 8 PoE+ ports. Budget is the page's \"up to\" figure.",
+      "ports": 8,
+      "poe_budget_w": 62,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs308ep/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs308epp",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS308EPP",
+      "notes": "Easy Smart Essentials PoE+; 8 PoE+ ports. Budget is the page's \"up to\" figure.",
+      "ports": 8,
+      "poe_budget_w": 123,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs308epp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs310tpv2",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS310TPv2",
+      "notes": "Smart Managed Essentials; 8 PoE+ ports + 2 dedicated SFP. Budget as printed.",
+      "ports": 10,
+      "poe_budget_w": 55,
+      "source_url": "https://www.netgear.com/business/wired/switches/smart/gs310tpv2/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs316ep",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS316EP",
+      "notes": "Easy Smart Essentials PoE+; 15 PoE+ ports + 1 SFP. Page lists 16 RJ45 plus 1 SFP but calls it 16-port; ports left unset.",
+      "poe_budget_w": 180,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs316ep/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs316epp",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS316EPP",
+      "notes": "Easy Smart Essentials PoE+; 15 PoE+ ports + 1 SFP. Page prints PoE budget as both 231W and 180W, and its port lines disagree; both left unset.",
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/gs316epp/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs324tpv2",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS324TPv2",
+      "notes": "Smart Managed Essentials; 24 PoE+ ports + 2 dedicated SFP. Budget as printed.",
+      "ports": 26,
+      "poe_budget_w": 190,
+      "source_url": "https://www.netgear.com/business/wired/switches/smart/gs324tpv2/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-gs348tpv2",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "GS348TPv2",
+      "notes": "Smart Managed Essentials; 48 PoE+ ports + 4 dedicated SFP. Budget as printed.",
+      "ports": 52,
+      "poe_budget_w": 380,
+      "source_url": "https://www.netgear.com/business/wired/switches/smart/gs348tpv2/",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "netgear-ms108eup",
+      "type": "net_switch_poe",
+      "manufacturer": "Netgear",
+      "name": "MS108EUP",
+      "notes": "Multi-gig (1G/2.5G) Easy Smart; 4 PoE+ and 4 PoE++ ports. Budget is the page's \"up to\" figure (Ultra60 PoE++).",
+      "ports": 8,
+      "poe_budget_w": 230,
+      "source_url": "https://www.netgear.com/business/wired/switches/easy-smart/ms108eup/",
+      "verified_on": "2026-12-20"
+    },
+    {
       "key": "reolink-cx410",
       "type": "cam_bullet",
       "manufacturer": "Reolink",
@@ -2266,6 +2413,300 @@
       "verified_on": "2026-12-19"
     },
     {
+      "key": "ubiquiti-u6-plus",
+      "type": "ap_ceiling",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi U6+",
+      "source_url": "https://techspecs.ui.com/unifi/wifi/u6-plus",
+      "verified_on": "2026-12-20",
+      "poe_w": 9,
+      "radios": {
+        "2.4": {
+          "tx": 26,
+          "gain": 3
+        },
+        "5": {
+          "tx": 26,
+          "gain": 5.4
+        }
+      },
+      "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+    },
+    {
+      "key": "ubiquiti-u6-pro",
+      "type": "ap_ceiling",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi U6 Pro",
+      "source_url": "https://techspecs.ui.com/unifi/wifi/u6-pro",
+      "verified_on": "2026-12-20",
+      "poe_w": 13,
+      "radios": {
+        "2.4": {
+          "tx": 22,
+          "gain": 4
+        },
+        "5": {
+          "tx": 26,
+          "gain": 6
+        }
+      },
+      "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+    },
+    {
+      "key": "ubiquiti-u7-iw",
+      "type": "ap_wall",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi U7 In-Wall",
+      "source_url": "https://techspecs.ui.com/unifi/wifi/u7-iw",
+      "verified_on": "2026-12-20",
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 4
+        },
+        "5": {
+          "tx": 24,
+          "gain": 8
+        }
+      },
+      "notes": "Power draw on the page depends on conditions or power method; poe_w left unset. Radios: max TX power and antenna gain per band as listed on the page."
+    },
+    {
+      "key": "ubiquiti-u7-lite",
+      "type": "ap_ceiling",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi U7 Lite",
+      "source_url": "https://techspecs.ui.com/unifi/wifi/u7-lite",
+      "verified_on": "2026-12-20",
+      "poe_w": 13,
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 4
+        },
+        "5": {
+          "tx": 24,
+          "gain": 5
+        }
+      },
+      "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+    },
+    {
+      "key": "ubiquiti-u7-outdoor",
+      "type": "ap_outdoor",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi U7 Outdoor",
+      "source_url": "https://techspecs.ui.com/unifi/wifi/u7-outdoor",
+      "verified_on": "2026-12-20",
+      "poe_w": 19,
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 8
+        },
+        "5": {
+          "tx": 26,
+          "gain": 12.5
+        }
+      },
+      "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+    },
+    {
+      "key": "ubiquiti-u7-pro",
+      "type": "ap_ceiling",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi U7 Pro",
+      "source_url": "https://techspecs.ui.com/unifi/wifi/u7-pro",
+      "verified_on": "2026-12-20",
+      "poe_w": 21,
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 4
+        },
+        "5": {
+          "tx": 26,
+          "gain": 6
+        },
+        "6": {
+          "tx": 23,
+          "gain": 5.8
+        }
+      },
+      "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+    },
+    {
+      "key": "ubiquiti-u7-pro-max",
+      "type": "ap_ceiling",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi U7 Pro Max",
+      "source_url": "https://techspecs.ui.com/unifi/wifi/u7-pro-max",
+      "verified_on": "2026-12-20",
+      "poe_w": 25,
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 4
+        },
+        "5": {
+          "tx": 29,
+          "gain": 6
+        },
+        "6": {
+          "tx": 23,
+          "gain": 5.9
+        }
+      },
+      "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+    },
+    {
+      "key": "ubiquiti-u7-pro-wall",
+      "type": "ap_wall",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi U7 Pro Wall",
+      "source_url": "https://techspecs.ui.com/unifi/wifi/u7-pro-wall",
+      "verified_on": "2026-12-20",
+      "poe_w": 22,
+      "radios": {
+        "2.4": {
+          "tx": 22,
+          "gain": 4
+        },
+        "5": {
+          "tx": 26,
+          "gain": 5
+        },
+        "6": {
+          "tx": 23,
+          "gain": 6
+        }
+      },
+      "notes": "Radios: max TX power and antenna gain per band as listed on the page."
+    },
+    {
+      "key": "ubiquiti-ucg-fiber",
+      "type": "net_gateway",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Cloud Gateway Fiber",
+      "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/ucg-fiber",
+      "verified_on": "2026-12-20",
+      "notes": "Ports: 4 x 2.5 GbE RJ45, 1 x 10 GbE RJ45, 2 x 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-ucg-max",
+      "type": "net_gateway",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Cloud Gateway Max",
+      "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/ucg-max",
+      "verified_on": "2026-12-20",
+      "notes": "Ports: 5 x 2.5 GbE RJ45."
+    },
+    {
+      "key": "ubiquiti-ucg-ultra",
+      "type": "net_gateway",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Cloud Gateway Ultra",
+      "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/ucg-ultra",
+      "verified_on": "2026-12-20",
+      "notes": "Ports: 4 x 1 GbE RJ45, 1 x 2.5 GbE RJ45."
+    },
+    {
+      "key": "ubiquiti-udm-pro",
+      "type": "net_gateway",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Dream Machine Pro",
+      "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro",
+      "verified_on": "2026-12-20",
+      "notes": "Ports: 9 x 1 GbE RJ45, 2 x 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-udm-pro-max",
+      "type": "net_gateway",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Dream Machine Pro Max",
+      "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-pro-max",
+      "verified_on": "2026-12-20",
+      "notes": "Ports: 8 x 1 GbE RJ45, 1 x 2.5 GbE RJ45, 2 x 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-udm-se",
+      "type": "net_gateway",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Dream Machine Special Edition",
+      "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udm-se",
+      "verified_on": "2026-12-20",
+      "notes": "Ports: 8 x 1 GbE RJ45, 1 x 2.5 GbE RJ45, 2 x 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-udr7",
+      "type": "net_gateway",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Dream Router 7",
+      "source_url": "https://techspecs.ui.com/unifi/cloud-gateways/udr7",
+      "verified_on": "2026-12-20",
+      "notes": "Ports: 4 (1 PoE) x 2.5 GbE RJ45, 1 x 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-unvr",
+      "type": "net_nvr",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Network Video Recorder",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/unvr",
+      "verified_on": "2026-12-20",
+      "notes": "Page lists (4) 2.5/3.5\" drive bays. Storage capacity not stated as a total; left unset."
+    },
+    {
+      "key": "ubiquiti-unvr-pro",
+      "type": "net_nvr",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Network Video Recorder Pro",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/unvr-pro",
+      "verified_on": "2026-12-20",
+      "notes": "Page lists (7) 2.5/3.5\" drive bays. Storage capacity not stated as a total; left unset."
+    },
+    {
+      "key": "ubiquiti-usw-16-poe",
+      "type": "net_switch_poe",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Standard 16 PoE",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-16-poe",
+      "verified_on": "2026-12-20",
+      "ports": 18,
+      "poe_budget_w": 42,
+      "notes": "Port count: 16 1 GbE RJ45, 2 1G SFP."
+    },
+    {
+      "key": "ubiquiti-usw-flex-2-5g-8",
+      "type": "net_switch",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Flex 2.5G",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-flex-2-5g-8",
+      "verified_on": "2026-12-20",
+      "ports": 10,
+      "notes": "Port count: 8 2.5 GbE RJ45, 1 10 GbE RJ45, 1 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-usw-flex-2-5g-8-poe",
+      "type": "net_switch_poe",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Flex 2.5G PoE",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-flex-2-5g-8-poe",
+      "verified_on": "2026-12-20",
+      "ports": 10,
+      "notes": "PoE availability varies by power input on the page; budget left unset. Port count: 8 2.5 GbE RJ45, 1 10 GbE RJ45, 1 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-usw-lite-16-poe",
+      "type": "net_switch_poe",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Lite 16 PoE",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-lite-16-poe",
+      "verified_on": "2026-12-20",
+      "ports": 16,
+      "poe_budget_w": 45,
+      "notes": "Port count: 16 1 GbE RJ45."
+    },
+    {
       "key": "ubiquiti-usw-lite-8-poe",
       "type": "net_switch_poe",
       "manufacturer": "Ubiquiti",
@@ -2275,6 +2716,231 @@
       "poe_budget_w": 52,
       "source_url": "https://techspecs.ui.com/unifi/switching/usw-lite-8-poe",
       "verified_on": "2026-12-19"
+    },
+    {
+      "key": "ubiquiti-usw-pro-max-16",
+      "type": "net_switch",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Pro Max 16",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-16",
+      "verified_on": "2026-12-20",
+      "ports": 18,
+      "notes": "Port count: 12 1 GbE RJ45, 4 2.5 GbE RJ45, 2 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-usw-pro-max-16-poe",
+      "type": "net_switch_poe",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Pro Max 16 PoE",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-16-poe",
+      "verified_on": "2026-12-20",
+      "ports": 18,
+      "poe_budget_w": 180,
+      "notes": "Port count: 12 1 GbE RJ45, 4 2.5 GbE RJ45, 2 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-usw-pro-max-24",
+      "type": "net_switch",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Pro Max 24",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-24",
+      "verified_on": "2026-12-20",
+      "ports": 26,
+      "notes": "Port count: 16 1 GbE RJ45, 8 2.5 GbE RJ45, 2 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-usw-pro-max-24-poe",
+      "type": "net_switch_poe",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Pro Max 24 PoE",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-pro-max-24-poe",
+      "verified_on": "2026-12-20",
+      "ports": 26,
+      "poe_budget_w": 400,
+      "notes": "Port count: 16 1 GbE RJ45, 8 2.5 GbE RJ45, 2 10G SFP+."
+    },
+    {
+      "key": "ubiquiti-usw-ultra",
+      "type": "net_switch_poe",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi Ultra",
+      "source_url": "https://techspecs.ui.com/unifi/switching/usw-ultra",
+      "verified_on": "2026-12-20",
+      "ports": 8,
+      "notes": "PoE availability varies by power input on the page; budget left unset. Port count: 8 1 GbE RJ45."
+    },
+    {
+      "key": "ubiquiti-uvc-g4-doorbell-pro",
+      "type": "cam_doorbell",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G4 Doorbell Pro",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g4-doorbell-pro",
+      "verified_on": "2026-12-20",
+      "res_w": 1600,
+      "res_h": 1200,
+      "notes": "Power draw on the page depends on conditions or power method; poe_w left unset. Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g4-doorbell-pro-poe-kit",
+      "type": "cam_doorbell",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G4 Doorbell Pro PoE Kit",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g4-doorbell-pro-poe-kit",
+      "verified_on": "2026-12-20",
+      "poe_w": 7,
+      "res_w": 1600,
+      "res_h": 1200,
+      "notes": "Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g5-bullet",
+      "type": "cam_bullet",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G5 Bullet",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-bullet",
+      "verified_on": "2026-12-20",
+      "poe_w": 4,
+      "fov": 84.4,
+      "res_w": 2688,
+      "res_h": 1512,
+      "notes": "Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g5-dome",
+      "type": "cam_dome",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G5 Dome",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-dome",
+      "verified_on": "2026-12-20",
+      "poe_w": 5,
+      "fov": 102.4,
+      "res_w": 2688,
+      "res_h": 1512,
+      "notes": "Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g5-dome-ultra",
+      "type": "cam_dome",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G5 Dome Ultra",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-dome-ultra",
+      "verified_on": "2026-12-20",
+      "poe_w": 4.2,
+      "fov": 102.4,
+      "res_w": 2688,
+      "res_h": 1512,
+      "notes": "Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g5-pro",
+      "type": "cam_bullet",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G5 Pro",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-pro",
+      "verified_on": "2026-12-20",
+      "res_w": 3840,
+      "res_h": 2160,
+      "notes": "Power draw on the page depends on conditions or power method; poe_w left unset. Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g5-ptz",
+      "type": "cam_ptz",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G5 PTZ",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-ptz",
+      "verified_on": "2026-12-20",
+      "poe_w": 14,
+      "res_w": 2688,
+      "res_h": 1512,
+      "notes": "Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g5-turret-ultra",
+      "type": "cam_turret",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G5 Turret Ultra",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g5-turret-ultra",
+      "verified_on": "2026-12-20",
+      "poe_w": 4,
+      "fov": 102.4,
+      "res_w": 2688,
+      "res_h": 1512,
+      "notes": "Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g6-bullet",
+      "type": "cam_bullet",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G6 Bullet",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g6-bullet",
+      "verified_on": "2026-12-20",
+      "poe_w": 9.9,
+      "fov": 109.9,
+      "res_w": 3840,
+      "res_h": 2160,
+      "notes": "Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g6-dome",
+      "type": "cam_dome",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G6 Dome",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g6-dome",
+      "verified_on": "2026-12-20",
+      "poe_w": 9.25,
+      "fov": 109.9,
+      "res_w": 3840,
+      "res_h": 2160,
+      "notes": "Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g6-pro-bullet",
+      "type": "cam_bullet",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G6 Pro Bullet",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g6-pro-bullet",
+      "verified_on": "2026-12-20",
+      "poe_w": 15,
+      "res_w": 3840,
+      "res_h": 2160,
+      "notes": "Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g6-pro-turret",
+      "type": "cam_turret",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G6 Pro Turret",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g6-pro-turret",
+      "verified_on": "2026-12-20",
+      "poe_w": 15,
+      "res_w": 3840,
+      "res_h": 2160,
+      "notes": "Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g6-ptz",
+      "type": "cam_ptz",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G6 PTZ",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g6-ptz",
+      "verified_on": "2026-12-20",
+      "poe_w": 24.5,
+      "res_w": 3840,
+      "res_h": 2160,
+      "notes": "Page lists several fields of view (lenses or modes); FOV left unset. Recording bitrate not published; left unset."
+    },
+    {
+      "key": "ubiquiti-uvc-g6-turret",
+      "type": "cam_turret",
+      "manufacturer": "Ubiquiti",
+      "name": "UniFi G6 Turret",
+      "source_url": "https://techspecs.ui.com/unifi/physical-security/uvc-g6-turret",
+      "verified_on": "2026-12-20",
+      "poe_w": 12.5,
+      "fov": 109.9,
+      "res_w": 3840,
+      "res_h": 2160,
+      "notes": "Recording bitrate not published; left unset."
     },
     {
       "key": "zooz-zse18",
@@ -2325,6 +2991,101 @@
       "protocol": "zwave",
       "source_url": "https://www.getzooz.com/zooz-zst39-z-wave-long-range-usb-stick/",
       "verified_on": "2026-12-19"
+    },
+    {
+      "key": "zyxel-gs1915-24ep",
+      "type": "net_switch_poe",
+      "manufacturer": "Zyxel",
+      "name": "GS1915-24EP",
+      "notes": "24-port GbE Smart Managed, PoE+ (802.3at). Budget per product page and user guide. Total port count incl. any SFP not confirmed, so ports left unset.",
+      "poe_budget_w": 130,
+      "source_url": "https://www.zyxel.com/global/en/products/switch/8-24-port-gbe-smart-managed-switch-gs1915-series/specifications",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "zyxel-gs1915-8",
+      "type": "net_switch",
+      "manufacturer": "Zyxel",
+      "name": "GS1915-8",
+      "notes": "8-port GbE Smart Managed, no PoE. Port count from datasheet: 8 x GbE RJ-45.",
+      "ports": 8,
+      "source_url": "https://download.zyxel.com/GS1915-8/datasheet/GS1915-8_1.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "zyxel-gs1915-8ep",
+      "type": "net_switch_poe",
+      "manufacturer": "Zyxel",
+      "name": "GS1915-8EP",
+      "notes": "8-port GbE Smart Managed; all 8 ports 802.3at PoE+. Budget per datasheet. Max power consumption 72 W.",
+      "ports": 8,
+      "poe_budget_w": 60,
+      "source_url": "https://download.zyxel.com/GS1915-8/datasheet/GS1915-8_1.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "zyxel-nwa110ax",
+      "type": "ap_ceiling",
+      "manufacturer": "Zyxel",
+      "name": "NWA110AX",
+      "notes": "Mount type not stated; entered as ceiling. TX = US typical conducted output power; gain = peak gain, per datasheet.",
+      "poe_w": 17,
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 5
+        },
+        "5": {
+          "tx": 23,
+          "gain": 6
+        }
+      },
+      "source_url": "https://download.zyxel.com/NWA110AX/datasheet/NWA110AX_1.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "zyxel-nwa210ax",
+      "type": "ap_ceiling",
+      "manufacturer": "Zyxel",
+      "name": "NWA210AX",
+      "notes": "Mount type not stated; entered as ceiling. TX = US typical conducted output power; gain = peak gain, per datasheet.",
+      "poe_w": 19,
+      "radios": {
+        "2.4": {
+          "tx": 23,
+          "gain": 5
+        },
+        "5": {
+          "tx": 25,
+          "gain": 6
+        }
+      },
+      "source_url": "https://download.zyxel.com/NWA210AX/datasheet/NWA210AX_1.pdf",
+      "verified_on": "2026-12-20"
+    },
+    {
+      "key": "zyxel-nwa220ax-6e",
+      "type": "ap_ceiling",
+      "manufacturer": "Zyxel",
+      "name": "NWA220AX-6E",
+      "notes": "Mount type not stated; entered as ceiling. TX = US typical conducted output power; gain = peak gain, per datasheet. Dual-radio: 5 and 6 GHz are alternatives per datasheet.",
+      "poe_w": 21,
+      "radios": {
+        "2.4": {
+          "tx": 24,
+          "gain": 3
+        },
+        "5": {
+          "tx": 25,
+          "gain": 5
+        },
+        "6": {
+          "tx": 24,
+          "gain": 6
+        }
+      },
+      "source_url": "https://download.zyxel.com/NWA220AX-6E/datasheet/NWA220AX-6E_1.pdf",
+      "verified_on": "2026-12-20"
     }
   ]
 }
